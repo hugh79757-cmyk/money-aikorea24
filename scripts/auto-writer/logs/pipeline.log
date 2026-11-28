@@ -4693,3 +4693,56 @@ Big적금
 2026-11-27 18:49:08,462 [INFO] 발행 성공: 20대 직장인, 경남은행 프리미엄 적금으로 연 2% 이상 금리 받는 방법 | loan | openai/gpt-oss-120b
 2026-11-27 18:49:08,462 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
 2026-11-27 18:49:08,462 [INFO] 파이프라인 종료 2026-11-27 18:49:08
+2026-11-28 17:27:05,995 [INFO] 파이프라인 시작 2026-11-28 17:27:05
+2026-11-28 17:27:06,000 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-11-28 17:27:06,008 [INFO] 처리 중: 원스톱기업애로종합지원
+2026-11-28 17:27:07,372 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 17:27:19,798 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 17:27:19,805 [INFO] 제목 추출: 30대 직장인을 위한 원스톱 기업 애로 해결 가이드: 창업·소상공인 지원
+2026-11-28 17:27:19,806 [INFO] refinish_title 적용: 30대 직장인을 위한 원스톱 기업 애로 해결 가이드: 창업·소상공인 지원 총정리
+2026-11-28 17:27:20,090 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-11-28 17:27:20,091 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'YEAR_REPLACED:2024']
+2026-11-28 17:27:21,028 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인을-위한-원스톱-기업-애로-해결-가이드-창업소상공인-지원-총정리-000022.md
+2026-11-28 17:27:21,030 [INFO] 발행 성공: 30대 직장인을 위한 원스톱 기업 애로 해결 가이드: 창업·소상공인 지원 | general | openai/gpt-oss-120b
+2026-11-28 17:27:21,035 [INFO] 처리 중: [적금] 중소기업은행 - IBK D-day적금(자유적립식)
+2026-11-28 17:27:22,095 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2026-11-28 17:27:22,289 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 17:27:36,350 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 17:27:36,352 [INFO] 제목 추출: 20대 직장인, 2026년 기준 중소기업은행 적금으로 목돈 모으는 가장 
+2026-11-28 17:27:36,352 [INFO] refinish_title 적용: 20대 직장인, 2026년 기준 중소기업은행 적금으로 목돈 모으는 가장 높은 금리 전략 아
+2026-11-28 17:27:37,287 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-11-28 17:27:37,287 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-11-28 17:27:37,991 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-2026년-기준-중소기업은행-적금으로-목돈-모으는-가장-높은-금리-전략-아낄-수-있는-법-210113.md
+2026-11-28 17:27:37,995 [INFO] 발행 성공: 20대 직장인, 2026년 기준 중소기업은행 적금으로 목돈 모으는 가장  | loan | openai/gpt-oss-20b
+2026-11-28 17:27:38,000 [INFO] 처리 중: 갑상선검사 서비스
+2026-11-28 17:27:38,866 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-11-28 17:27:38,867 [INFO] Retrying request in 24.000000 seconds (retry 1 of 2)
+2026-11-28 17:28:02,951 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2026-11-28 17:28:03,596 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 17:28:12,164 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 17:28:12,166 [INFO] 제목 추출: 맞벌이 신혼부부, 1만 5천 원으로 챙기는 갑상선 건강 검진법
+2026-11-28 17:28:12,166 [INFO] refinish_title 적용: 맞벌이 신혼부부, 1만 5천 원으로 챙기는 갑상선 건강 검진법 조건 비교 정리
+2026-11-28 17:28:12,446 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-11-28 17:28:12,446 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-11-28 17:28:13,602 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-신혼부부-1만-5천-원으로-챙기는-갑상선-건강-검진법-조건-비교-정리-000135.md
+2026-11-28 17:28:13,604 [INFO] 발행 성공: 맞벌이 신혼부부, 1만 5천 원으로 챙기는 갑상선 건강 검진법 조건 비교 | insurance | gemini-3.1-flash-lite
+2026-11-28 17:28:13,610 [INFO] 처리 중: [적금] 중소기업은행 - IBK탄소제로적금(자유적립식)
+2026-11-28 17:28:15,290 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 17:28:22,458 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 17:28:22,460 [INFO] 제목 추출: 20대 직장인 목돈 마련, IBK탄소제로적금 우대금리 2.0%p 챙기는 
+2026-11-28 17:28:22,460 [INFO] refinish_title 적용: 20대 직장인 목돈 마련, IBK탄소제로적금 우대금리 2.0%p 서둘러 신청하세요
+2026-11-28 17:28:22,737 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-11-28 17:28:22,737 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-11-28 17:28:23,430 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-목돈-마련-IBK탄소제로적금-우대금리-20p-서둘러-신청하세요-210121.md
+2026-11-28 17:28:23,431 [INFO] 발행 성공: 20대 직장인 목돈 마련, IBK탄소제로적금 우대금리 2.0%p 서둘러  | loan | gemini-3.1-flash-lite
+2026-11-28 17:28:23,437 [INFO] 처리 중: 대한민국 동행축제
+2026-11-28 17:28:25,167 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 17:28:33,607 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-28 17:28:33,609 [INFO] 제목 추출: 30대 직장인, 부업으로 내 브랜드 키우는 '대한민국 동행축제' 활용법
+2026-11-28 17:28:33,609 [INFO] refinish_title 적용: 30대 직장인, 부업으로 내 브랜드 키우는 '대한민국 동행축제' 활용법 신청 기한 다가오는
+2026-11-28 17:28:33,880 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-11-28 17:28:33,881 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'YEAR_REPLACED:2024']
+2026-11-28 17:28:35,336 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인-부업으로-내-브랜드-키우는-대한민국-동행축제-활용법-신청-기한-다가오는데-000024.md
+2026-11-28 17:28:35,338 [INFO] 발행 성공: 30대 직장인, 부업으로 내 브랜드 키우는 '대한민국 동행축제' 활용법  | general | gemini-3.1-flash-lite
+2026-11-28 17:28:35,338 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
+2026-11-28 17:28:35,338 [INFO] 파이프라인 종료 2026-11-28 17:28:35

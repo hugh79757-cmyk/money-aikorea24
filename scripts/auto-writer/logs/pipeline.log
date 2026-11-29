@@ -4746,3 +4746,59 @@ Big적금
 2026-11-28 17:28:35,338 [INFO] 발행 성공: 30대 직장인, 부업으로 내 브랜드 키우는 '대한민국 동행축제' 활용법  | general | gemini-3.1-flash-lite
 2026-11-28 17:28:35,338 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
 2026-11-28 17:28:35,338 [INFO] 파이프라인 종료 2026-11-28 17:28:35
+2026-11-29 17:35:00,186 [INFO] 파이프라인 시작 2026-11-29 17:35:00
+2026-11-29 17:35:00,190 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-11-29 17:35:00,199 [INFO] 처리 중: 구로형 산후조리비용 지원
+2026-11-29 17:36:15,456 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:36:23,157 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:36:23,164 [INFO] 제목 추출: 구로구 맞벌이 부부라면 꼭 챙겨야 할 산후조리비 50만 원 지원 신청법
+2026-11-29 17:36:23,164 [INFO] refinish_title 적용: 구로구 맞벌이 부부라면 꼭 챙겨야 할 산후조리비 50만 원 지원 신청법 서둘러 신청하세요
+2026-11-29 17:36:23,556 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-11-29 17:36:24,542 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/구로구-맞벌이-부부라면-꼭-챙겨야-할-산후조리비-50만-원-지원-신청법-서둘러-신청하세요-000136.md
+2026-11-29 17:36:24,545 [INFO] 발행 성공: 구로구 맞벌이 부부라면 꼭 챙겨야 할 산후조리비 50만 원 지원 신청법  | insurance | gemini-3.1-flash-lite
+2026-11-29 17:36:24,550 [INFO] 처리 중: [적금] 중소기업은행 - IBK중기근로자우대적금
+(자유적립식)
+2026-11-29 17:36:26,839 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-11-29 17:36:26,840 [INFO] Retrying request in 0.489015 seconds (retry 1 of 2)
+2026-11-29 17:36:36,445 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-11-29 17:36:36,446 [INFO] Retrying request in 0.842094 seconds (retry 2 of 2)
+2026-11-29 17:36:37,842 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:36:48,675 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:36:48,677 [INFO] 제목 추출: 20대 직장인, IBK중기근로자우대적금으로 연 2%대 금리 챙기는 법
+2026-11-29 17:36:48,677 [INFO] refinish_title 적용: 20대 직장인, IBK중기근로자우대적금으로 연 2%대 금리 깔끔하게 정리
+2026-11-29 17:36:49,074 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-11-29 17:36:50,152 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-IBK중기근로자우대적금으로-연-2대-금리-깔끔하게-정리-210122.md
+2026-11-29 17:36:50,154 [INFO] 발행 성공: 20대 직장인, IBK중기근로자우대적금으로 연 2%대 금리 깔끔하게 정리 | loan | gemini-3.1-flash-lite
+2026-11-29 17:36:50,159 [INFO] 처리 중: [적금] 중소기업은행 - IBK모으기통장(자유적립식)
+2026-11-29 17:36:51,610 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:36:59,740 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:36:59,742 [INFO] 제목 추출: 20대 직장인 목돈 모으기, IBK모으기통장 활용 전략
+2026-11-29 17:36:59,742 [INFO] refinish_title 적용: 20대 직장인 목돈 모으기, IBK모으기통장 활용 전략 덜어주는 법
+2026-11-29 17:37:00,697 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-11-29 17:37:00,697 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-11-29 17:37:01,558 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-목돈-모으기-IBK모으기통장-활용-전략-덜어주는-법-210129.md
+2026-11-29 17:37:01,560 [INFO] 발행 성공: 20대 직장인 목돈 모으기, IBK모으기통장 활용 전략 덜어주는 법 | loan | gemini-3.1-flash-lite
+2026-11-29 17:37:01,565 [INFO] 처리 중: 입양축하금 지급(비장애아동)
+2026-11-29 17:37:02,977 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:37:16,812 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-11-29 17:37:16,812 [INFO] Retrying request in 0.376276 seconds (retry 1 of 2)
+2026-11-29 17:37:20,403 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:37:20,405 [INFO] 제목 추출: 구로구 맞벌이 신혼부부라면 꼭 알아야 할 입양축하금 100만 원 신청법
+2026-11-29 17:37:20,405 [INFO] refinish_title 적용: 구로구 맞벌이 신혼부부라면 꼭 알아야 할 입양축하금 100만 원 신청법 받아본 후기
+2026-11-29 17:37:20,961 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-11-29 17:37:20,961 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'YEAR_REPLACED:2024']
+2026-11-29 17:37:22,061 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/구로구-맞벌이-신혼부부라면-꼭-알아야-할-입양축하금-100만-원-신청법-받아본-후기-000139.md
+2026-11-29 17:37:22,063 [INFO] 발행 성공: 구로구 맞벌이 신혼부부라면 꼭 알아야 할 입양축하금 100만 원 신청법  | insurance | gemini-3.1-flash-lite
+2026-11-29 17:37:22,069 [INFO] 처리 중: 글로벌 강소기업 1,000+ 프로젝트
+2026-11-29 17:37:23,670 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:37:28,500 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-11-29 17:37:28,501 [INFO] Retrying request in 0.455844 seconds (retry 1 of 2)
+2026-11-29 17:37:32,438 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 17:37:32,440 [INFO] 제목 추출: 30대 직장인, 다니는 회사가 '글로벌 강소기업'이라면 챙겨야 할 혜택
+2026-11-29 17:37:32,440 [INFO] refinish_title 적용: 30대 직장인, 다니는 회사가 '글로벌 강소기업'이라면 챙겨야 할 혜택 신청 방법
+2026-11-29 17:37:33,768 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-11-29 17:37:33,769 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법']
+2026-11-29 17:37:34,819 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인-다니는-회사가-글로벌-강소기업이라면-챙겨야-할-혜택-신청-방법-000026.md
+2026-11-29 17:37:34,821 [INFO] 발행 성공: 30대 직장인, 다니는 회사가 '글로벌 강소기업'이라면 챙겨야 할 혜택  | general | gemini-3.1-flash-lite
+2026-11-29 17:37:34,821 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
+2026-11-29 17:37:34,821 [INFO] 파이프라인 종료 2026-11-29 17:37:34

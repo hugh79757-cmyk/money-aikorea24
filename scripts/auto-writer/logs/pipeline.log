@@ -4895,3 +4895,31 @@ Big적금
 2026-12-02 06:45:23,788 [INFO] [SKIP] URL 비활성: 중소기업 매출채권팩토링 지원
 2026-12-02 06:45:23,788 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-02 06:45:23,788 [INFO] 파이프라인 종료 2026-12-02 06:45:23
+2026-12-03 11:09:59,216 [INFO] 파이프라인 시작 2026-12-03 11:09:59
+2026-12-03 11:09:59,226 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-03 11:09:59,232 [INFO] 처리 중: 시장경영지원
+2026-12-03 11:10:01,323 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 11:10:22,933 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 11:10:22,938 [INFO] 제목 추출: 전통시장 경영 활성화 지원, 30대 직장인이 알아야 할 이유
+2026-12-03 11:10:22,938 [INFO] refinish_title 적용: 전통시장 경영 활성화 지원, 30대 직장인이 알아야 할 이유 아낄 수 있는 법
+2026-12-03 11:10:23,358 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-03 11:10:23,359 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:조건', 'HEADING_MISSING:방법', 'YEAR_REPLACED:2024']
+2026-12-03 11:10:24,169 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/전통시장-경영-활성화-지원-30대-직장인이-알아야-할-이유-아낄-수-있는-법-000034.md
+2026-12-03 11:10:24,171 [INFO] 발행 성공: 전통시장 경영 활성화 지원, 30대 직장인이 알아야 할 이유 아낄 수 있 | general | gemini-3.1-flash-lite
+2026-12-03 11:10:24,175 [INFO] 처리 중: [적금] 국민은행 - KB 특★한 적금
+2026-12-03 11:10:26,143 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 11:10:33,652 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 11:10:33,653 [INFO] 제목 추출: 20대 직장인 목돈 마련, KB 특★한 적금으로 연 4%대 금리 받는 법
+2026-12-03 11:10:33,653 [INFO] refinish_title 적용: 20대 직장인 목돈 마련, KB 특★한 적금으로 연 4%대 금리 한눈에 정리
+2026-12-03 11:10:33,655 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-03 11:10:33,655 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-03 11:10:34,873 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-목돈-마련-KB-특한-적금으로-연-4대-금리-한눈에-정리-100104.md
+2026-12-03 11:10:34,875 [INFO] 발행 성공: 20대 직장인 목돈 마련, KB 특★한 적금으로 연 4%대 금리 한눈에  | loan | gemini-3.1-flash-lite
+2026-12-03 11:10:34,879 [INFO] 처리 중: 학대피해아동 심리검사 및 의료비 지원
+2026-12-03 11:10:34,879 [INFO] [SKIP] 부적합 키워드: 학대피해아동 심리검사 및 의료비 지원
+2026-12-03 11:10:34,883 [INFO] 처리 중: 한의약 치매 건강증진사업
+2026-12-03 11:10:34,883 [INFO] [SKIP] 부적합 키워드: 한의약 치매 건강증진사업
+2026-12-03 11:10:34,887 [INFO] 처리 중: 취약계층 반려동물 의료비 지원
+2026-12-03 11:10:34,887 [INFO] [SKIP] 부적합 키워드: 취약계층 반려동물 의료비 지원
+2026-12-03 11:10:34,887 [INFO] 2건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-03 11:10:34,887 [INFO] 파이프라인 종료 2026-12-03 11:10:34

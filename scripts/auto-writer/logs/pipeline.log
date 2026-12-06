@@ -5014,3 +5014,45 @@ Big적금
 2026-12-05 17:52:41,104 [INFO] 발행 성공: 20대 직장인 목돈 마련, NH내가Green초록세상적금 금리 혜택과 우대 | loan | gemini-3.1-flash-lite
 2026-12-05 17:52:41,104 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-05 17:52:41,104 [INFO] 파이프라인 종료 2026-12-05 17:52:41
+2026-12-06 17:44:57,374 [INFO] 파이프라인 시작 2026-12-06 17:44:57
+2026-12-06 17:44:57,377 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-06 17:44:57,383 [INFO] 처리 중: 저소득 주민 국민건강보험료 지원
+2026-12-06 17:44:57,384 [INFO] [SKIP] 부적합 키워드: 저소득 주민 국민건강보험료 지원
+2026-12-06 17:44:57,416 [INFO] 처리 중: 가정위탁아동 생일축하금 지원
+2026-12-06 17:44:59,103 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 17:45:06,477 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 17:45:06,481 [INFO] 제목 추출: 맞벌이 신혼부부라면 꼭 알아야 할 우리 동네 돌봄 지원: 가정위탁아동 생
+2026-12-06 17:45:06,481 [INFO] refinish_title 적용: 맞벌이 신혼부부라면 꼭 알아야 할 우리 동네 돌봄 지원: 가정위탁아동 생일축하금 총정리
+2026-12-06 17:45:07,187 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-06 17:45:07,188 [INFO] [validator] 수정됨: ['HEADING_MISSING:조건']
+2026-12-06 17:45:08,042 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-신혼부부라면-꼭-알아야-할-우리-동네-돌봄-지원-가정위탁아동-생일축하금-총정리-000105.md
+2026-12-06 17:45:08,044 [INFO] 발행 성공: 맞벌이 신혼부부라면 꼭 알아야 할 우리 동네 돌봄 지원: 가정위탁아동 생 | insurance | gemini-3.1-flash-lite
+2026-12-06 17:45:08,047 [INFO] 처리 중: [적금] 농협은행주식회사 - NH고향사랑기부적금
+2026-12-06 17:45:09,682 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 17:45:20,233 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 17:45:20,235 [INFO] 제목 추출: 20대 직장인이라면 주목, 농협 NH고향사랑기부적금 금리 혜택 챙기는 법
+2026-12-06 17:45:20,235 [INFO] refinish_title 적용: 20대 직장인이라면 주목, 농협 NH고향사랑기부적금 금리 혜택 놓치면 손해
+2026-12-06 17:45:21,271 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-06 17:45:21,271 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-06 17:45:22,260 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인이라면-주목-농협-NH고향사랑기부적금-금리-혜택-놓치면-손해-7-0001.md
+2026-12-06 17:45:22,261 [INFO] 발행 성공: 20대 직장인이라면 주목, 농협 NH고향사랑기부적금 금리 혜택 놓치면 손 | loan | gemini-3.1-flash-lite
+2026-12-06 17:45:22,265 [INFO] 처리 중: 중소기업 기술보호 디지털포렌식 지원
+2026-12-06 17:45:23,784 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 17:45:31,128 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 17:45:31,129 [INFO] 제목 추출: 30대 직장인이라면 꼭 알아야 할 중소기업 기술보호, 디지털포렌식 지원 
+2026-12-06 17:45:31,129 [INFO] refinish_title 적용: 30대 직장인이라면 꼭 알아야 할 중소기업 기술보호, 디지털포렌식 지원 제도 혜택 보는 법
+2026-12-06 17:45:31,476 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-06 17:45:31,476 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-06 17:45:32,380 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인이라면-꼭-알아야-할-중소기업-기술보호-디지털포렌식-지원-제도-혜택-보는-법-000039.md
+2026-12-06 17:45:32,381 [INFO] 발행 성공: 30대 직장인이라면 꼭 알아야 할 중소기업 기술보호, 디지털포렌식 지원  | general | gemini-3.1-flash-lite
+2026-12-06 17:45:32,385 [INFO] 처리 중: [적금] 농협은행주식회사 - NH직장인월복리적금
+2026-12-06 17:45:33,920 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 17:45:55,307 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 17:45:55,308 [INFO] 제목 추출: 20대 직장인 목돈 마련, NH직장인월복리적금 우대금리 챙기는 법
+2026-12-06 17:45:55,308 [INFO] refinish_title 적용: 20대 직장인 목돈 마련, NH직장인월복리적금 우대금리 꼭 챙기세요
+2026-12-06 17:45:56,935 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-06 17:45:56,935 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-06 17:45:58,230 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-목돈-마련-NH직장인월복리적금-우대금리-꼭-챙기세요-4-0001.md
+2026-12-06 17:45:58,231 [INFO] 발행 성공: 20대 직장인 목돈 마련, NH직장인월복리적금 우대금리 꼭 챙기세요 | loan | gemini-3.1-flash-lite
+2026-12-06 17:45:58,231 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-06 17:45:58,231 [INFO] 파이프라인 종료 2026-12-06 17:45:58

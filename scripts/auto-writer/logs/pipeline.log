@@ -5153,3 +5153,52 @@ Big적금
 2026-12-08 21:16:50,287 [INFO] 발행 성공: 금천구 거주 신혼부부라면 꼭 알아야 할 입양축하금 지원 제도 실제 혜택  | insurance | gemini-3.1-flash-lite
 2026-12-08 21:16:50,287 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-08 21:16:50,287 [INFO] 파이프라인 종료 2026-12-08 21:16:50
+2026-12-09 23:58:22,995 [INFO] 파이프라인 시작 2026-12-09 23:58:22
+2026-12-09 23:58:22,999 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-09 23:58:23,007 [INFO] 처리 중: [적금] 주식회사 케이뱅크 - 데굴데굴 농장
+2026-12-09 23:58:25,066 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 23:58:33,397 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 23:58:33,404 [INFO] 제목 추출: 20대 적금, 케이뱅크 데굴 농장으로 목돈 모으는 실전 전략
+2026-12-09 23:58:33,404 [INFO] refinish_title 적용: 20대 적금, 케이뱅크 데굴 농장으로 목돈 모으는 실전 전략 한 번에 정리
+2026-12-09 23:58:34,528 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-09 23:58:34,529 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-09 23:58:35,522 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-적금-케이뱅크-데굴-농장으로-목돈-모으는-실전-전략-한-번에-정리-000005.md
+2026-12-09 23:58:35,529 [INFO] 발행 성공: 20대 적금, 케이뱅크 데굴 농장으로 목돈 모으는 실전 전략 한 번에 정 | loan | gemini-3.1-flash-lite
+2026-12-09 23:58:35,534 [INFO] 처리 중: 중소기업 손해액 산정 지원사업
+2026-12-09 23:58:37,998 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 23:58:48,105 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 23:58:48,106 [INFO] 제목 추출: 중소기업 기술 유출 피해, 손해액 산정 비용 최대 100% 지원받는 법
+2026-12-09 23:58:48,106 [INFO] refinish_title 적용: 중소기업 기술 유출 피해, 손해액 산정 비용 최대 100% 지원 지원받는 방법
+2026-12-09 23:58:48,403 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-09 23:58:48,404 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:조건', 'HEADING_MISSING:방법']
+2026-12-09 23:58:49,206 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/중소기업-기술-유출-피해-손해액-산정-비용-최대-100-지원-지원받는-방법-000042.md
+2026-12-09 23:58:49,209 [INFO] 발행 성공: 중소기업 기술 유출 피해, 손해액 산정 비용 최대 100% 지원 지원받는 | general | gemini-3.1-flash-lite
+2026-12-09 23:58:49,214 [INFO] 처리 중: [적금] 주식회사 케이뱅크 - 마이키즈 적금
+2026-12-09 23:58:50,504 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 23:58:58,960 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 23:58:58,961 [INFO] 제목 추출: 20대 직장인, 5년 만기 적금으로 목돈 만드는 현실적인 전략
+2026-12-09 23:58:58,961 [INFO] refinish_title 적용: 20대 직장인, 5년 만기 적금으로 목돈 만드는 현실적인 전략 챙기는 법
+2026-12-09 23:58:59,528 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-09 23:58:59,529 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-09 23:59:00,336 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-5년-만기-적금으로-목돈-만드는-현실적인-전략-챙기는-법-000006.md
+2026-12-09 23:59:00,339 [INFO] 발행 성공: 20대 직장인, 5년 만기 적금으로 목돈 만드는 현실적인 전략 챙기는 법 | loan | gemini-3.1-flash-lite
+2026-12-09 23:59:00,344 [INFO] 처리 중: 장애인활동지원 구비추가(최중증독거장애인)
+2026-12-09 23:59:08,695 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 23:59:21,696 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 23:59:21,698 [INFO] 제목 추출: 맞벌이 신혼부부라면 꼭 알아야 할 장애인 활동지원 추가 서비스
+2026-12-09 23:59:21,698 [INFO] refinish_title 적용: 맞벌이 신혼부부라면 꼭 알아야 할 장애인 활동지원 추가 서비스 마지막 기회
+2026-12-09 23:59:22,470 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-09 23:59:22,471 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-09 23:59:23,332 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-신혼부부라면-꼭-알아야-할-장애인-활동지원-추가-서비스-마지막-기회-000116.md
+2026-12-09 23:59:23,334 [INFO] 발행 성공: 맞벌이 신혼부부라면 꼭 알아야 할 장애인 활동지원 추가 서비스 마지막 기 | insurance | gemini-3.1-flash-lite
+2026-12-09 23:59:23,339 [INFO] 처리 중: [적금] 주식회사 케이뱅크 - 주거래우대 자유적금
+2026-12-09 23:59:29,201 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 23:59:38,530 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 23:59:38,531 [INFO] 제목 추출: 20대 직장인 목돈 마련, 케이뱅크 주거래우대 자유적금으로 시작할까?
+2026-12-09 23:59:38,532 [INFO] refinish_title 적용: 20대 직장인 목돈 마련, 케이뱅크 주거래우대 자유적금으로 시작할까? 5분 만에 정리
+2026-12-09 23:59:38,832 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-09 23:59:38,832 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-09 23:59:39,911 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-목돈-마련-케이뱅크-주거래우대-자유적금으로-시작할까-5분-만에-정리-000000.md
+2026-12-09 23:59:39,913 [INFO] 발행 성공: 20대 직장인 목돈 마련, 케이뱅크 주거래우대 자유적금으로 시작할까? 5 | loan | gemini-3.1-flash-lite
+2026-12-09 23:59:39,913 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-09 23:59:39,913 [INFO] 파이프라인 종료 2026-12-09 23:59:39

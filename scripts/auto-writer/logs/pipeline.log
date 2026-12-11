@@ -5202,3 +5202,54 @@ Big적금
 2026-12-09 23:59:39,913 [INFO] 발행 성공: 20대 직장인 목돈 마련, 케이뱅크 주거래우대 자유적금으로 시작할까? 5 | loan | gemini-3.1-flash-lite
 2026-12-09 23:59:39,913 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-09 23:59:39,913 [INFO] 파이프라인 종료 2026-12-09 23:59:39
+2026-12-11 02:28:10,038 [INFO] 파이프라인 시작 2026-12-11 02:28:10
+2026-12-11 02:28:10,097 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-11 02:28:10,106 [INFO] 처리 중: 아토피피부염 환아 보습제 지원
+2026-12-11 02:28:17,214 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 02:28:30,963 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 02:28:30,968 [INFO] 제목 추출: 맞벌이 신혼부부, 자녀 아토피 보습제 지원금 놓치지 않는 법
+2026-12-11 02:28:30,968 [INFO] refinish_title 적용: 맞벌이 신혼부부, 자녀 아토피 보습제 지원금 놓치지 않는 법 혜택 보는 법
+2026-12-11 02:28:31,243 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-11 02:28:31,244 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-11 02:28:32,214 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-신혼부부-자녀-아토피-보습제-지원금-놓치지-않는-법-혜택-보는-법-000370.md
+2026-12-11 02:28:32,220 [INFO] 발행 성공: 맞벌이 신혼부부, 자녀 아토피 보습제 지원금 놓치지 않는 법 혜택 보는  | insurance | gemini-3.1-flash-lite
+2026-12-11 02:28:32,225 [INFO] 처리 중: [적금] 수협은행 - Sh해양플라스틱Zero!적금
+(정액적립식)
+2026-12-11 02:28:41,275 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 02:28:49,557 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 02:28:49,559 [INFO] 제목 추출: 20대 직장인 목돈 마련, 수협 Sh해양플라스틱Zero!적금으로 시작해도
+2026-12-11 02:28:49,559 [INFO] refinish_title 적용: 20대 직장인 목돈 마련, 수협 Sh해양플라스틱Zero!적금으로 시작해도 될까? 놓치지 마
+2026-12-11 02:28:49,830 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-11 02:28:49,830 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-11 02:28:50,561 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-목돈-마련-수협-Sh해양플라스틱Zero적금으로-시작해도-될까-놓치지-마세요-300011.md
+2026-12-11 02:28:50,582 [INFO] 발행 성공: 20대 직장인 목돈 마련, 수협 Sh해양플라스틱Zero!적금으로 시작해도 | loan | gemini-3.1-flash-lite
+2026-12-11 02:28:50,587 [INFO] 처리 중: 중소기업 기술보호 정책보험 지원사업
+2026-12-11 02:28:52,327 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 02:29:05,467 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 02:29:05,469 [INFO] 제목 추출: 30대 직장인이라면 주목, 중소기업 기술보호 정책보험으로 보험료 80% 
+2026-12-11 02:29:05,469 [INFO] refinish_title 적용: 30대 직장인이라면 주목, 중소기업 기술보호 정책보험으로 보험료 80% 아끼는 법 3단계로
+2026-12-11 02:29:05,746 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-11 02:29:05,746 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-11 02:29:06,534 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인이라면-주목-중소기업-기술보호-정책보험으로-보험료-80-아끼는-법-3단계로-끝내기-000043.md
+2026-12-11 02:29:06,535 [INFO] 발행 성공: 30대 직장인이라면 주목, 중소기업 기술보호 정책보험으로 보험료 80%  | general | gemini-3.1-flash-lite
+2026-12-11 02:29:06,540 [INFO] 처리 중: 장애인가정 출산지원금 지급
+2026-12-11 02:29:12,897 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 02:29:25,704 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 02:29:25,705 [INFO] 제목 추출: 맞벌이 부부라면 놓치지 마세요, 장애인가정 출산지원금 50만 원 신청법
+2026-12-11 02:29:25,706 [INFO] refinish_title 적용: 맞벌이 부부라면 놓치지 마세요, 장애인가정 출산지원금 50만 원 신청법 알고 계셨나요?
+2026-12-11 02:29:26,090 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-11 02:29:26,091 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-11 02:29:26,745 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-부부라면-놓치지-마세요-장애인가정-출산지원금-50만-원-신청법-알고-계셨나요-000101.md
+2026-12-11 02:29:26,747 [INFO] 발행 성공: 맞벌이 부부라면 놓치지 마세요, 장애인가정 출산지원금 50만 원 신청법  | insurance | gemini-3.1-flash-lite
+2026-12-11 02:29:26,752 [INFO] 처리 중: [적금] 수협은행 - 헤이(Hey)적금
+(정액적립식)
+2026-12-11 02:29:31,691 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 02:29:45,557 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-11 02:29:45,559 [INFO] 제목 추출: 20대 직장인 목돈 마련, 수협 Hey적금 금리 혜택과 실질 수익률 분석
+2026-12-11 02:29:45,559 [INFO] refinish_title 적용: 20대 직장인 목돈 마련, 수협 Hey적금 금리 혜택과 실질 수익률 분석 지원받는 방법
+2026-12-11 02:29:45,823 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-11 02:29:45,824 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법']
+2026-12-11 02:29:46,641 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-목돈-마련-수협-Hey적금-금리-혜택과-실질-수익률-분석-지원받는-방법-700041.md
+2026-12-11 02:29:46,642 [INFO] 발행 성공: 20대 직장인 목돈 마련, 수협 Hey적금 금리 혜택과 실질 수익률 분석 | loan | gemini-3.1-flash-lite
+2026-12-11 02:29:46,642 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-11 02:29:46,642 [INFO] 파이프라인 종료 2026-12-11 02:29:46

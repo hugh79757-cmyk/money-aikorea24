@@ -5295,3 +5295,45 @@ Big적금
 2026-12-12 02:20:33,197 [INFO] [SKIP] 부적합 키워드: 취약계층 독감 무료접종 지원
 2026-12-12 02:20:33,199 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-12 02:20:33,199 [INFO] 파이프라인 종료 2026-12-12 02:20:33
+2026-12-13 01:01:56,709 [INFO] 파이프라인 시작 2026-12-13 01:01:56
+2026-12-13 01:01:56,714 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-13 01:01:56,723 [INFO] 처리 중: 기초수급자 명절 위문금 지급
+2026-12-13 01:01:58,437 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-13 01:02:06,275 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-13 01:02:06,282 [INFO] 제목 추출: 맞벌이 신혼부부라면 꼭 알아야 할 정부 지원금, 기초수급자 명절 위문금의
+2026-12-13 01:02:06,282 [INFO] refinish_title 적용: 맞벌이 신혼부부라면 꼭 알아야 할 정부 지원금, 기초수급자 명절 위문금의 실체 신청 방법
+2026-12-13 01:02:07,163 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-13 01:02:07,164 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'YEAR_REPLACED:2024']
+2026-12-13 01:02:07,975 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-신혼부부라면-꼭-알아야-할-정부-지원금-기초수급자-명절-위문금의-실체-신청-방법-000112.md
+2026-12-13 01:02:07,978 [INFO] 발행 성공: 맞벌이 신혼부부라면 꼭 알아야 할 정부 지원금, 기초수급자 명절 위문금의 | insurance | gemini-3.1-flash-lite
+2026-12-13 01:02:07,983 [INFO] 처리 중: [적금] 수협은행 - 헤이(Hey)적금
+(자유적립식)
+2026-12-13 01:02:09,780 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-13 01:02:17,502 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-13 01:02:17,505 [INFO] 제목 추출: 20대 직장인 목돈 마련, 수협 헤이(Hey)적금 금리 혜택 완벽 분석
+2026-12-13 01:02:17,505 [INFO] refinish_title 적용: 20대 직장인 목돈 마련, 수협 헤이(Hey)적금 금리 혜택 완벽 분석 지원받는 방법
+2026-12-13 01:02:17,887 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-13 01:02:17,887 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-13 01:02:18,545 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-목돈-마련-수협-헤이Hey적금-금리-혜택-완벽-분석-지원받는-방법-700041.md
+2026-12-13 01:02:18,547 [INFO] 발행 성공: 20대 직장인 목돈 마련, 수협 헤이(Hey)적금 금리 혜택 완벽 분석  | loan | gemini-3.1-flash-lite
+2026-12-13 01:02:18,556 [INFO] 처리 중: 통합기술보호지원반
+2026-12-13 01:02:19,815 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-13 01:02:28,258 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-13 01:02:28,259 [INFO] 제목 추출: 30대 직장인, 다니는 회사의 기술 유출이 걱정된다면? 통합기술보호지원반
+2026-12-13 01:02:28,260 [INFO] refinish_title 적용: 30대 직장인, 다니는 회사의 기술 유출이 걱정된다면? 통합기술보호지원반 활용법 총정리
+2026-12-13 01:02:28,526 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-13 01:02:28,527 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-13 01:02:29,206 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인-다니는-회사의-기술-유출이-걱정된다면-통합기술보호지원반-활용법-총정리-000045.md
+2026-12-13 01:02:29,208 [INFO] 발행 성공: 30대 직장인, 다니는 회사의 기술 유출이 걱정된다면? 통합기술보호지원반 | general | gemini-3.1-flash-lite
+2026-12-13 01:02:29,213 [INFO] 처리 중: [적금] 주식회사 카카오뱅크 - 카카오뱅크 자유적금
+2026-12-13 01:02:30,664 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-13 01:02:38,063 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-13 01:02:38,064 [INFO] 제목 추출: 20대 직장인, 카카오뱅크 자유적금으로 목돈 모으기 전 반드시 알아야 할
+2026-12-13 01:02:38,064 [INFO] refinish_title 적용: 20대 직장인, 카카오뱅크 자유적금으로 목돈 모으기 전 반드시 알아야 할 것 놓치면 아까운
+2026-12-13 01:02:38,323 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-13 01:02:38,977 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-카카오뱅크-자유적금으로-목돈-모으기-전-반드시-알아야-할-것-놓치면-아까운-5-0002.md
+2026-12-13 01:02:38,979 [INFO] 발행 성공: 20대 직장인, 카카오뱅크 자유적금으로 목돈 모으기 전 반드시 알아야 할 | loan | gemini-3.1-flash-lite
+2026-12-13 01:02:38,985 [INFO] 처리 중: 저소득 주민 건강보험료 등 지원
+2026-12-13 01:02:38,985 [INFO] [SKIP] 부적합 키워드: 저소득 주민 건강보험료 등 지원
+2026-12-13 01:02:38,986 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-13 01:02:38,986 [INFO] 파이프라인 종료 2026-12-13 01:02:38

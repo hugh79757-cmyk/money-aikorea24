@@ -5337,3 +5337,38 @@ Big적금
 2026-12-13 01:02:38,985 [INFO] [SKIP] 부적합 키워드: 저소득 주민 건강보험료 등 지원
 2026-12-13 01:02:38,986 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-13 01:02:38,986 [INFO] 파이프라인 종료 2026-12-13 01:02:38
+2026-12-14 00:42:35,935 [INFO] 파이프라인 시작 2026-12-14 00:42:35
+2026-12-14 00:42:35,940 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-14 00:42:35,948 [INFO] 처리 중: 장애인휠체어 등 수리비 지원
+2026-12-14 00:42:37,697 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-14 00:42:44,393 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-14 00:42:44,400 [INFO] 제목 추출: 맞벌이 부부도 알아두면 좋은 장애인 보조기기 수리비 지원 혜택
+2026-12-14 00:42:44,400 [INFO] refinish_title 적용: 맞벌이 부부도 알아두면 좋은 장애인 보조기기 수리비 지원 혜택 지원받는 방법
+2026-12-14 00:42:45,342 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-14 00:42:45,344 [INFO] [validator] 수정됨: ['HEADING_MISSING:조건']
+2026-12-14 00:42:46,419 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-부부도-알아두면-좋은-장애인-보조기기-수리비-지원-혜택-지원받는-방법-000119.md
+2026-12-14 00:42:46,422 [INFO] 발행 성공: 맞벌이 부부도 알아두면 좋은 장애인 보조기기 수리비 지원 혜택 지원받는  | insurance | gemini-3.1-flash-lite
+2026-12-14 00:42:46,427 [INFO] 처리 중: [적금] 주식회사 카카오뱅크 - 카카오뱅크 26주적금
+2026-12-14 00:42:48,714 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-14 00:42:56,328 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-14 00:42:56,330 [INFO] 제목 추출: 20대 직장인, 카카오뱅크 26주 적금으로 목돈 모으는 실전 전략
+2026-12-14 00:42:56,330 [INFO] refinish_title 적용: 20대 직장인, 카카오뱅크 26주 적금으로 목돈 모으는 실전 전략 서둘러야 하는 이유
+2026-12-14 00:42:56,340 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-14 00:42:56,340 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법']
+2026-12-14 00:42:57,209 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-카카오뱅크-26주-적금으로-목돈-모으는-실전-전략-서둘러야-하는-이유-5-0005.md
+2026-12-14 00:42:57,352 [INFO] 발행 성공: 20대 직장인, 카카오뱅크 26주 적금으로 목돈 모으는 실전 전략 서둘러 | loan | gemini-3.1-flash-lite
+2026-12-14 00:42:57,358 [INFO] 처리 중: 중소기업 기술분쟁 조정중재
+2026-12-14 00:43:07,387 [INFO] [SKIP] URL 비활성: 중소기업 기술분쟁 조정중재
+2026-12-14 00:43:07,394 [INFO] 처리 중: 중소기업 기술보호 법무지원단
+2026-12-14 00:43:08,800 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-14 00:43:15,538 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-14 00:43:15,539 [INFO] 제목 추출: 30대 직장인이라면 주목, 중소기업 기술보호 법무지원단 활용법
+2026-12-14 00:43:15,539 [INFO] refinish_title 적용: 30대 직장인이라면 주목, 중소기업 기술보호 법무지원단 활용법 챙기는 법
+2026-12-14 00:43:15,851 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-14 00:43:15,852 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:조건']
+2026-12-14 00:43:16,665 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인이라면-주목-중소기업-기술보호-법무지원단-활용법-챙기는-법-000047.md
+2026-12-14 00:43:16,680 [INFO] 발행 성공: 30대 직장인이라면 주목, 중소기업 기술보호 법무지원단 활용법 챙기는 법 | general | gemini-3.1-flash-lite
+2026-12-14 00:43:16,685 [INFO] 처리 중: 보건소 금연클리닉 지원
+2026-12-14 00:43:16,685 [INFO] [SKIP] 부적합 키워드: 보건소 금연클리닉 지원
+2026-12-14 00:43:16,687 [INFO] 3건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-14 00:43:16,687 [INFO] 파이프라인 종료 2026-12-14 00:43:16

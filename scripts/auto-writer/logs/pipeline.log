@@ -5455,3 +5455,16 @@ Big적금
 2026-12-16 04:14:53,843 [INFO] [SKIP] URL 비활성: 우리동네 크라우드펀딩
 2026-12-16 04:14:53,843 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-16 04:14:53,843 [INFO] 파이프라인 종료 2026-12-16 04:14:53
+2026-12-16 19:23:05,655 [INFO] 파이프라인 시작 2026-12-16 19:23:05
+2026-12-16 19:23:05,661 [INFO] 오늘 4건 발행됨, 1건 남음
+2026-12-16 19:23:05,670 [INFO] 처리 중: 로컬브랜드 창출
+2026-12-16 19:23:08,408 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-16 19:23:17,110 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-16 19:23:17,118 [INFO] 제목 추출: 30대 직장인, 부업으로 골목상권 살리고 수익까지 챙기는 법
+2026-12-16 19:23:17,118 [INFO] refinish_title 적용: 30대 직장인, 부업으로 골목상권 살리고 수익까지 마지막 기회
+2026-12-16 19:23:17,372 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-16 19:23:17,373 [INFO] [validator] 수정됨: ['HEADING_MISSING:방법']
+2026-12-16 19:23:18,233 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인-부업으로-골목상권-살리고-수익까지-마지막-기회-000052.md
+2026-12-16 19:23:18,235 [INFO] 발행 성공: 30대 직장인, 부업으로 골목상권 살리고 수익까지 마지막 기회 | general | gemini-3.1-flash-lite
+2026-12-16 19:23:18,235 [INFO] 1건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-16 19:23:18,235 [INFO] 파이프라인 종료 2026-12-16 19:23:18

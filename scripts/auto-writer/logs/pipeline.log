@@ -5503,3 +5503,44 @@ Big적금
 2026-12-18 15:41:52,082 [INFO] [SKIP] URL 비활성: 복지등기우편서비스
 2026-12-18 15:41:52,083 [INFO] 발행 없음
 2026-12-18 15:41:52,083 [INFO] 파이프라인 종료 2026-12-18 15:41:52
+2026-12-19 14:55:36,028 [INFO] 파이프라인 시작 2026-12-19 14:55:36
+2026-12-19 14:55:36,163 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-19 14:55:36,172 [INFO] 처리 중: 음식점 주방 정리수납 지원 컨설팅
+2026-12-19 14:55:38,189 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 14:55:44,778 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 14:55:44,786 [INFO] 제목 추출: 맞벌이 부부라면 주목, 우리 동네 음식점 위생을 바꾸는 정리수납 컨설팅
+2026-12-19 14:55:44,786 [INFO] refinish_title 적용: 맞벌이 부부라면 주목, 우리 동네 음식점 위생을 바꾸는 정리수납 컨설팅 총집합
+2026-12-19 14:55:45,079 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-19 14:55:45,080 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-19 14:55:46,141 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-부부라면-주목-우리-동네-음식점-위생을-바꾸는-정리수납-컨설팅-총집합-000430.md
+2026-12-19 14:55:46,149 [INFO] 발행 성공: 맞벌이 부부라면 주목, 우리 동네 음식점 위생을 바꾸는 정리수납 컨설팅  | insurance | gemini-3.1-flash-lite
+2026-12-19 14:55:46,154 [INFO] 처리 중: [적금] 토스뱅크 주식회사 - 토스뱅크 아이 적금
+2026-12-19 14:55:47,925 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 14:55:55,215 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 14:55:55,220 [INFO] 제목 추출: 20대 직장인 목돈 마련, 토스뱅크 아이 적금 금리 혜택 완벽 분석
+2026-12-19 14:55:55,220 [INFO] refinish_title 적용: 20대 직장인 목돈 마련, 토스뱅크 아이 적금 금리 혜택 완벽 분석 새로운 기준
+2026-12-19 14:55:55,584 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-19 14:55:55,584 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-19 14:55:56,423 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/20대-직장인-목돈-마련-토스뱅크-아이-적금-금리-혜택-완벽-분석-새로운-기준-001005.md
+2026-12-19 14:55:56,425 [INFO] 발행 성공: 20대 직장인 목돈 마련, 토스뱅크 아이 적금 금리 혜택 완벽 분석 새로 | loan | gemini-3.1-flash-lite
+2026-12-19 14:55:56,430 [INFO] 처리 중: 장기요양보험 재가급여 부담금 지원
+2026-12-19 14:55:56,430 [INFO] [SKIP] 부적합 키워드: 장기요양보험 재가급여 부담금 지원
+2026-12-19 14:55:56,436 [INFO] 처리 중: 아동학대 피해아동 응급의료비 지원
+2026-12-19 14:55:57,735 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 14:56:03,260 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 14:56:03,264 [INFO] 제목 추출: 맞벌이 부부가 꼭 알아야 할 아동학대 피해아동 응급의료비 지원 제도
+2026-12-19 14:56:03,264 [INFO] refinish_title 적용: 맞벌이 부부가 꼭 알아야 할 아동학대 피해아동 응급의료비 지원 제도 진짜일까?
+2026-12-19 14:56:03,580 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-19 14:56:04,407 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-부부가-꼭-알아야-할-아동학대-피해아동-응급의료비-지원-제도-진짜일까-000105.md
+2026-12-19 14:56:04,409 [INFO] 발행 성공: 맞벌이 부부가 꼭 알아야 할 아동학대 피해아동 응급의료비 지원 제도 진짜 | insurance | gemini-3.1-flash-lite
+2026-12-19 14:56:04,414 [INFO] 처리 중: [주택담보대출] 우리은행 - 우리아파트론
+2026-12-19 14:56:05,911 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 14:56:12,820 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-19 14:56:12,825 [INFO] 제목 추출: 생애 최초 내 집 마련, 우리은행 주택담보대출 금리와 조건 완벽 분석
+2026-12-19 14:56:12,825 [INFO] refinish_title 적용: 생애 최초 내 집 마련, 우리은행 주택담보대출 금리와 조건 완벽 분석 딱 3가지만 기억하세
+2026-12-19 14:56:13,105 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-19 14:56:13,105 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-19 14:56:13,955 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/생애-최초-내-집-마련-우리은행-주택담보대출-금리와-조건-완벽-분석-딱-3가지만-기억하세요-1_1054.md
+2026-12-19 14:56:13,957 [INFO] 발행 성공: 생애 최초 내 집 마련, 우리은행 주택담보대출 금리와 조건 완벽 분석 딱 | loan | gemini-3.1-flash-lite
+2026-12-19 14:56:13,957 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-19 14:56:13,957 [INFO] 파이프라인 종료 2026-12-19 14:56:13

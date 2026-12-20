@@ -5544,3 +5544,51 @@ Big적금
 2026-12-19 14:56:13,957 [INFO] 발행 성공: 생애 최초 내 집 마련, 우리은행 주택담보대출 금리와 조건 완벽 분석 딱 | loan | gemini-3.1-flash-lite
 2026-12-19 14:56:13,957 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-19 14:56:13,957 [INFO] 파이프라인 종료 2026-12-19 14:56:13
+2026-12-20 15:10:22,687 [INFO] 파이프라인 시작 2026-12-20 15:10:22
+2026-12-20 15:10:22,693 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-20 15:10:22,703 [INFO] 처리 중: 탄소중립 사업화 지원
+2026-12-20 15:10:24,385 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 15:10:31,623 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 15:10:31,629 [INFO] 제목 추출: 30대 직장인, 탄소중립 기술로 창업이나 부업 고민한다면 주목해야 할 지
+2026-12-20 15:10:31,629 [INFO] refinish_title 적용: 30대 직장인, 탄소중립 기술로 창업이나 부업 고민한다면 주목해야 할 지원금 아낄 수 있는
+2026-12-20 15:10:32,173 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-20 15:10:32,174 [INFO] [validator] 수정됨: ['HEADING_MISSING:방법']
+2026-12-20 15:10:33,146 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인-탄소중립-기술로-창업이나-부업-고민한다면-주목해야-할-지원금-아낄-수-있는-법-000054.md
+2026-12-20 15:10:33,161 [INFO] 발행 성공: 30대 직장인, 탄소중립 기술로 창업이나 부업 고민한다면 주목해야 할 지 | general | gemini-3.1-flash-lite
+2026-12-20 15:10:33,166 [INFO] 처리 중: [주택담보대출] 우리은행 - 우리부동산론
+2026-12-20 15:10:36,812 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 15:10:44,382 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 15:10:44,386 [INFO] 제목 추출: 생애 최초 내집 마련, 우리은행 주택담보대출 조건과 비용 완벽 분석
+2026-12-20 15:10:44,387 [INFO] refinish_title 적용: 생애 최초 내집 마련, 우리은행 주택담보대출 조건과 비용 완벽 분석 신청 방법
+2026-12-20 15:10:44,722 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-20 15:10:44,722 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법']
+2026-12-20 15:10:45,617 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/생애-최초-내집-마련-우리은행-주택담보대출-조건과-비용-완벽-분석-신청-방법-1_1055.md
+2026-12-20 15:10:45,619 [INFO] 발행 성공: 생애 최초 내집 마련, 우리은행 주택담보대출 조건과 비용 완벽 분석 신청 | loan | gemini-3.1-flash-lite
+2026-12-20 15:10:45,624 [INFO] 처리 중: 저소득주민 국민건강보험료 지원
+2026-12-20 15:10:47,780 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 15:10:55,822 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 15:10:55,825 [INFO] 제목 추출: 서울 동작구 거주 맞벌이 신혼부부라면 꼭 알아야 할 건강보험료 지원 정보
+2026-12-20 15:10:55,826 [INFO] refinish_title 적용: 서울 동작구 거주 맞벌이 신혼부부라면 꼭 알아야 할 건강보험료 지원 정보 신청해 보니
+2026-12-20 15:10:56,193 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-20 15:10:57,049 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/서울-동작구-거주-맞벌이-신혼부부라면-꼭-알아야-할-건강보험료-지원-정보-신청해-보니-000106.md
+2026-12-20 15:10:57,051 [INFO] 발행 성공: 서울 동작구 거주 맞벌이 신혼부부라면 꼭 알아야 할 건강보험료 지원 정보 | insurance | gemini-3.1-flash-lite
+2026-12-20 15:10:57,055 [INFO] 처리 중: [주택담보대출] 한국스탠다드차타드은행 - 주택담보대출
+2026-12-20 15:10:58,343 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 15:11:05,708 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 15:11:05,712 [INFO] 제목 추출: 신혼부부 내 집 마련, 한국스탠다드차타드은행 주택담보대출 조건과 실질 비
+2026-12-20 15:11:05,712 [INFO] refinish_title 적용: 신혼부부 내 집 마련, 한국스탠다드차타드은행 주택담보대출 조건과 실질 비용 분석 얼마나 받
+2026-12-20 15:11:06,013 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-20 15:11:06,014 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법']
+2026-12-20 15:11:06,931 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/신혼부부-내-집-마련-한국스탠다드차타드은행-주택담보대출-조건과-실질-비용-분석-얼마나-받을까-002015.md
+2026-12-20 15:11:06,932 [INFO] 발행 성공: 신혼부부 내 집 마련, 한국스탠다드차타드은행 주택담보대출 조건과 실질 비 | loan | gemini-3.1-flash-lite
+2026-12-20 15:11:06,937 [INFO] 처리 중: 민관협력 오픈이노베이션 지원
+2026-12-20 15:11:09,822 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 15:11:17,636 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 15:11:17,639 [INFO] 제목 추출: 30대 직장인, 사이드 프로젝트를 넘어 창업을 꿈꾼다면? 민관협력 오픈이
+2026-12-20 15:11:17,639 [INFO] refinish_title 적용: 30대 직장인, 사이드 프로젝트를 넘어 창업을 꿈꾼다면? 민관협력 오픈이노베이션 지원금 챙
+2026-12-20 15:11:19,272 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-20 15:11:19,272 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:조건', 'YEAR_REPLACED:2024']
+2026-12-20 15:11:20,276 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인-사이드-프로젝트를-넘어-창업을-꿈꾼다면-민관협력-오픈이노베이션-지원금-챙기기-손해-보지-않으려-000055.md
+2026-12-20 15:11:20,278 [INFO] 발행 성공: 30대 직장인, 사이드 프로젝트를 넘어 창업을 꿈꾼다면? 민관협력 오픈이 | general | gemini-3.1-flash-lite
+2026-12-20 15:11:20,278 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-20 15:11:20,278 [INFO] 파이프라인 종료 2026-12-20 15:11:20

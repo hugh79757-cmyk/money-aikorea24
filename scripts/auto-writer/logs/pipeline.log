@@ -5655,3 +5655,58 @@ Big적금
 2026-12-21 18:52:43,771 [INFO] 발행 성공: 30대 직장인, 사이드 프로젝트로 창업 꿈꾼다면? 글로벌 액셀러레이팅 지 | general | gemini-3.1-flash-lite
 2026-12-21 18:52:43,771 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-21 18:52:43,771 [INFO] 파이프라인 종료 2026-12-21 18:52:43
+2026-12-22 16:35:28,468 [INFO] 파이프라인 시작 2026-12-22 16:35:28
+2026-12-22 16:35:28,472 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-22 16:35:28,479 [INFO] 처리 중: [주택담보대출] 아이엠뱅크 - IM주택담보대출_금융채5년변동(생활)
+2026-12-22 16:35:46,785 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-12-22 16:35:46,786 [INFO] Retrying request in 0.498896 seconds (retry 1 of 2)
+2026-12-22 16:35:47,753 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 16:35:56,569 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 16:35:56,572 [INFO] 제목 추출: 서울 신혼부부 내 집 마련, 아이엠뱅크 주택담보대출 조건과 비용 총정리
+2026-12-22 16:35:56,573 [INFO] refinish_title 적용: 서울 신혼부부 내 집 마련, 아이엠뱅크 주택담보대출 조건과 비용 놓치지 마세요
+2026-12-22 16:35:56,871 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-22 16:35:56,872 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-22 16:35:57,703 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/서울-신혼부부-내-집-마련-아이엠뱅크-주택담보대출-조건과-비용-놓치지-마세요-162002.md
+2026-12-22 16:35:57,722 [INFO] 발행 성공: 서울 신혼부부 내 집 마련, 아이엠뱅크 주택담보대출 조건과 비용 놓치지  | loan | gemini-3.1-flash-lite
+2026-12-22 16:35:57,726 [INFO] 처리 중: 저소득층 명절 위문품비 지원
+2026-12-22 16:36:18,289 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 16:36:26,336 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 16:36:26,337 [INFO] 제목 추출: 맞벌이 신혼부부라면 꼭 확인해야 할 지자체 지원금: 저소득층 명절 위문품
+2026-12-22 16:36:26,337 [INFO] refinish_title 적용: 맞벌이 신혼부부라면 꼭 확인해야 할 지자체 지원금: 저소득층 명절 위문품비 지원 누가 받을
+2026-12-22 16:36:26,613 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-22 16:36:26,613 [INFO] [validator] 수정됨: ['HEADING_MISSING:방법']
+2026-12-22 16:36:27,991 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-신혼부부라면-꼭-확인해야-할-지자체-지원금-저소득층-명절-위문품비-지원-누가-받을-수-있을까-000123.md
+2026-12-22 16:36:27,993 [INFO] 발행 성공: 맞벌이 신혼부부라면 꼭 확인해야 할 지자체 지원금: 저소득층 명절 위문품 | insurance | gemini-3.1-flash-lite
+2026-12-22 16:36:27,997 [INFO] 처리 중: [주택담보대출] 아이엠뱅크 - 장기모기지론-코픽스6개월변동(구입)
+2026-12-22 16:36:58,518 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-12-22 16:36:58,518 [INFO] Retrying request in 0.422756 seconds (retry 1 of 2)
+2026-12-22 16:37:09,560 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-12-22 16:37:09,560 [INFO] Retrying request in 0.935373 seconds (retry 2 of 2)
+2026-12-22 16:37:27,716 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 16:38:15,217 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 16:38:15,221 [INFO] 제목 추출: 생애 첫 내 집 마련, 아이엠뱅크 주택담보대출 조건과 비용 완벽 분석
+2026-12-22 16:38:15,221 [INFO] refinish_title 적용: 생애 첫 내 집 마련, 아이엠뱅크 주택담보대출 조건과 비용 완벽 분석 적용 후기
+2026-12-22 16:38:15,499 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-22 16:38:15,500 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-22 16:38:16,501 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/생애-첫-내-집-마련-아이엠뱅크-주택담보대출-조건과-비용-완벽-분석-적용-후기-001001.md
+2026-12-22 16:38:16,503 [INFO] 발행 성공: 생애 첫 내 집 마련, 아이엠뱅크 주택담보대출 조건과 비용 완벽 분석 적 | loan | gemini-3.1-flash-lite
+2026-12-22 16:38:16,507 [INFO] 처리 중: 창업중심대학
+2026-12-22 16:39:06,014 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 16:39:21,421 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 16:39:21,425 [INFO] 제목 추출: 30대 직장인, 퇴사 없이 ‘창업중심대학’으로 사업화 자금 받는 법
+2026-12-22 16:39:21,425 [INFO] refinish_title 적용: 30대 직장인, 퇴사 없이 ‘창업중심대학’으로 사업화 자금 A to Z
+2026-12-22 16:39:21,726 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-22 16:39:21,726 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법']
+2026-12-22 16:39:22,335 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인-퇴사-없이-창업중심대학으로-사업화-자금-A-to-Z-000058.md
+2026-12-22 16:39:22,337 [INFO] 발행 성공: 30대 직장인, 퇴사 없이 ‘창업중심대학’으로 사업화 자금 A to Z | general | gemini-3.1-flash-lite
+2026-12-22 16:39:22,341 [INFO] 처리 중: [주택담보대출] 아이엠뱅크 - 장기모기지론_금융채5년변동(구입)
+2026-12-22 16:39:24,239 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 16:39:32,030 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 16:39:32,033 [INFO] 제목 추출: 생애 최초 내 집 마련, 신혼부부에게 적합한 주택담보대출 전략
+2026-12-22 16:39:32,033 [INFO] refinish_title 적용: 생애 최초 내 집 마련, 신혼부부에게 적합한 주택담보대출 전략 3단계로 끝내기
+2026-12-22 16:39:32,308 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-22 16:39:32,308 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-22 16:39:33,084 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/생애-최초-내-집-마련-신혼부부에게-적합한-주택담보대출-전략-3단계로-끝내기-001001.md
+2026-12-22 16:39:33,086 [INFO] 발행 성공: 생애 최초 내 집 마련, 신혼부부에게 적합한 주택담보대출 전략 3단계로  | loan | gemini-3.1-flash-lite
+2026-12-22 16:39:33,086 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-22 16:39:33,086 [INFO] 파이프라인 종료 2026-12-22 16:39:33

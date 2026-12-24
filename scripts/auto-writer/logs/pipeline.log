@@ -5761,3 +5761,45 @@ Big적금
 2026-12-23 16:27:35,544 [INFO] 발행 성공: 생애 최초 내 집 마련, 부산 신혼부부가 BNK행복스케치 모기지론을 선택 | loan | gemini-3.1-flash-lite
 2026-12-23 16:27:35,544 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-23 16:27:35,544 [INFO] 파이프라인 종료 2026-12-23 16:27:35
+2026-12-24 16:15:39,929 [INFO] 파이프라인 시작 2026-12-24 16:15:39
+2026-12-24 16:15:39,933 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-24 16:15:39,943 [INFO] 처리 중: 유실·유기동물 입양비 지원
+2026-12-24 16:15:39,943 [INFO] [SKIP] 부적합 키워드: 유실·유기동물 입양비 지원
+2026-12-24 16:15:40,261 [INFO] 처리 중: 동작구 신생아 상해,질병 보험료 지원
+2026-12-24 16:15:41,746 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 16:15:48,907 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 16:15:48,911 [INFO] 제목 추출: 동작구 거주 맞벌이 부부라면, 둘째 출산 시 신생아 보험료 지원 챙기세요
+2026-12-24 16:15:48,912 [INFO] refinish_title 적용: 동작구 거주 맞벌이 부부라면, 둘째 출산 시 신생아 보험료 지원 챙기세요 총집합
+2026-12-24 16:15:49,416 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-24 16:15:49,417 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법', 'YEAR_REPLACED:2024']
+2026-12-24 16:15:50,215 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/동작구-거주-맞벌이-부부라면-둘째-출산-시-신생아-보험료-지원-챙기세요-총집합-000142.md
+2026-12-24 16:15:50,360 [INFO] 발행 성공: 동작구 거주 맞벌이 부부라면, 둘째 출산 시 신생아 보험료 지원 챙기세요 | insurance | gemini-3.1-flash-lite
+2026-12-24 16:15:50,365 [INFO] 처리 중: [주택담보대출] 부산은행 - BNK357금리안심모기지론
+2026-12-24 16:16:07,795 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 16:16:15,331 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 16:16:15,333 [INFO] 제목 추출: 부산 신혼부부 내 집 마련, BNK357금리안심모기지론 선택 전 필수 체
+2026-12-24 16:16:15,333 [INFO] refinish_title 적용: 부산 신혼부부 내 집 마련, BNK357금리안심모기지론 선택 전 필수 체크리스트 3단계로 
+2026-12-24 16:16:15,613 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-24 16:16:15,613 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법']
+2026-12-24 16:16:16,438 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/부산-신혼부부-내-집-마련-BNK357금리안심모기지론-선택-전-필수-체크리스트-3단계로-끝내기-7_0599.md
+2026-12-24 16:16:16,440 [INFO] 발행 성공: 부산 신혼부부 내 집 마련, BNK357금리안심모기지론 선택 전 필수 체 | loan | gemini-3.1-flash-lite
+2026-12-24 16:16:16,445 [INFO] 처리 중: 상생페이백
+2026-12-24 16:16:17,982 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 16:16:25,569 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 16:16:25,572 [INFO] 제목 추출: 사회초년생 카드값 방어, 상생페이백으로 최대 33만원 환급받는 법
+2026-12-24 16:16:25,572 [INFO] refinish_title 적용: 사회초년생 카드값 방어, 상생페이백으로 최대 33만원 환급 한 번에 비교
+2026-12-24 16:16:25,833 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-24 16:16:25,834 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법', 'YEAR_REPLACED:2006,2024']
+2026-12-24 16:16:26,591 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/사회초년생-카드값-방어-상생페이백으로-최대-33만원-환급-한-번에-비교-000062.md
+2026-12-24 16:16:26,625 [INFO] 발행 성공: 사회초년생 카드값 방어, 상생페이백으로 최대 33만원 환급 한 번에 비교 | general | gemini-3.1-flash-lite
+2026-12-24 16:16:26,630 [INFO] 처리 중: [주택담보대출] 부산은행 - ONE주택담보대출
+2026-12-24 16:16:27,907 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 16:16:34,377 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-24 16:16:34,379 [INFO] 제목 추출: 생애 첫 내 집 마련, 부산은행 ONE주택담보대출 금리와 비용 완벽 분석
+2026-12-24 16:16:34,379 [INFO] refinish_title 적용: 생애 첫 내 집 마련, 부산은행 ONE주택담보대출 금리와 비용 완벽 분석 챙기는 법
+2026-12-24 16:16:34,758 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-24 16:16:34,758 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법']
+2026-12-24 16:16:36,180 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/생애-첫-내-집-마련-부산은행-ONE주택담보대출-금리와-비용-완벽-분석-챙기는-법-7_1744.md
+2026-12-24 16:16:36,182 [INFO] 발행 성공: 생애 첫 내 집 마련, 부산은행 ONE주택담보대출 금리와 비용 완벽 분석 | loan | gemini-3.1-flash-lite
+2026-12-24 16:16:36,182 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-24 16:16:36,182 [INFO] 파이프라인 종료 2026-12-24 16:16:36

@@ -5803,3 +5803,45 @@ Big적금
 2026-12-24 16:16:36,182 [INFO] 발행 성공: 생애 첫 내 집 마련, 부산은행 ONE주택담보대출 금리와 비용 완벽 분석 | loan | gemini-3.1-flash-lite
 2026-12-24 16:16:36,182 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-24 16:16:36,182 [INFO] 파이프라인 종료 2026-12-24 16:16:36
+2026-12-25 16:24:10,173 [INFO] 파이프라인 시작 2026-12-25 16:24:10
+2026-12-25 16:24:10,177 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-25 16:24:10,184 [INFO] 처리 중: 임산부 친환경농산물 꾸러미 지원
+2026-12-25 16:24:12,208 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 16:24:19,129 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 16:24:19,134 [INFO] 제목 추출: 맞벌이 신혼부부라면 꼭 챙겨야 할 임산부 친환경농산물 꾸러미 지원 혜택
+2026-12-25 16:24:19,134 [INFO] refinish_title 적용: 맞벌이 신혼부부라면 꼭 챙겨야 할 임산부 친환경농산물 꾸러미 지원 혜택 챙기는 법
+2026-12-25 16:24:19,399 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-25 16:24:19,399 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:조건']
+2026-12-25 16:24:20,141 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-신혼부부라면-꼭-챙겨야-할-임산부-친환경농산물-꾸러미-지원-혜택-챙기는-법-000145.md
+2026-12-25 16:24:20,146 [INFO] 발행 성공: 맞벌이 신혼부부라면 꼭 챙겨야 할 임산부 친환경농산물 꾸러미 지원 혜택  | insurance | gemini-3.1-flash-lite
+2026-12-25 16:24:20,150 [INFO] 처리 중: [주택담보대출] 광주은행 - KJB셀렉트 주택담보대출
+2026-12-25 16:24:21,610 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 16:24:29,525 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 16:24:29,529 [INFO] 제목 추출: 광주 30대 신혼부부, 내 집 마련 주택담보대출 꼼꼼히 따져보기
+2026-12-25 16:24:29,530 [INFO] refinish_title 적용: 광주 30대 신혼부부, 내 집 마련 주택담보대출 꼼꼼히 따져보기 요점만 쏙쏙
+2026-12-25 16:24:29,910 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-25 16:24:29,910 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법']
+2026-12-25 16:24:30,579 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/광주-30대-신혼부부-내-집-마련-주택담보대출-꼼꼼히-따져보기-요점만-쏙쏙-001732.md
+2026-12-25 16:24:30,580 [INFO] 발행 성공: 광주 30대 신혼부부, 내 집 마련 주택담보대출 꼼꼼히 따져보기 요점만  | loan | gemini-3.1-flash-lite
+2026-12-25 16:24:30,585 [INFO] 처리 중: 소모성자재납품업  중소기업 지원
+2026-12-25 16:24:31,705 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 16:24:39,269 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 16:24:39,273 [INFO] 제목 추출: 소모성자재 납품업 중소기업이라면, 매출 올리는 정부 지원 사업 활용법
+2026-12-25 16:24:39,273 [INFO] refinish_title 적용: 소모성자재 납품업 중소기업이라면, 매출 올리는 정부 지원 사업 활용법 혜택 보는 법
+2026-12-25 16:24:39,533 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-25 16:24:39,533 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-25 16:24:40,439 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/소모성자재-납품업-중소기업이라면-매출-올리는-정부-지원-사업-활용법-혜택-보는-법-000063.md
+2026-12-25 16:24:40,441 [INFO] 발행 성공: 소모성자재 납품업 중소기업이라면, 매출 올리는 정부 지원 사업 활용법 혜 | general | gemini-3.1-flash-lite
+2026-12-25 16:24:40,445 [INFO] 처리 중: [주택담보대출] 제주은행 - 금리safe모기지론
+2026-12-25 16:24:41,963 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 16:24:50,377 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 16:24:50,384 [INFO] 제목 추출: 생애 최초 내 집 마련, 제주은행 금리Safe모기지론 조건 완벽 분석
+2026-12-25 16:24:50,385 [INFO] refinish_title 적용: 생애 최초 내 집 마련, 제주은행 금리Safe모기지론 조건 완벽 분석 한 번에 정리
+2026-12-25 16:24:50,896 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-25 16:24:50,897 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-25 16:24:51,533 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/생애-최초-내-집-마련-제주은행-금리Safe모기지론-조건-완벽-분석-한-번에-정리-106723.md
+2026-12-25 16:24:51,535 [INFO] 발행 성공: 생애 최초 내 집 마련, 제주은행 금리Safe모기지론 조건 완벽 분석 한 | loan | gemini-3.1-flash-lite
+2026-12-25 16:24:51,540 [INFO] 처리 중: 동작구민 건강주치의 사업 운영
+2026-12-25 16:24:51,540 [INFO] [SKIP] 부적합 키워드: 동작구민 건강주치의 사업 운영
+2026-12-25 16:24:51,543 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-25 16:24:51,543 [INFO] 파이프라인 종료 2026-12-25 16:24:51

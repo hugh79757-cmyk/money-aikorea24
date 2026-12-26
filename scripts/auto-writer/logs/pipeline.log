@@ -5845,3 +5845,53 @@ Big적금
 2026-12-25 16:24:51,540 [INFO] [SKIP] 부적합 키워드: 동작구민 건강주치의 사업 운영
 2026-12-25 16:24:51,543 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-25 16:24:51,543 [INFO] 파이프라인 종료 2026-12-25 16:24:51
+2026-12-26 15:36:44,239 [INFO] 파이프라인 시작 2026-12-26 15:36:44
+2026-12-26 15:36:44,243 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-26 15:36:44,252 [INFO] 처리 중: 동작 백일축하용품 대여
+2026-12-26 15:36:45,970 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 15:36:53,321 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 15:36:53,325 [INFO] 제목 추출: 동작구 맞벌이 부부라면 꼭 챙겨야 할 ‘백일 축하용품 대여’ 신청 가이드
+2026-12-26 15:36:53,326 [INFO] refinish_title 적용: 동작구 맞벌이 부부라면 꼭 챙겨야 할 ‘백일 축하용품 대여’ 신청 지원받는 방법
+2026-12-26 15:36:53,705 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-26 15:36:53,706 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'YEAR_REPLACED:2024']
+2026-12-26 15:36:54,739 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/동작구-맞벌이-부부라면-꼭-챙겨야-할-백일-축하용품-대여-신청-지원받는-방법-000161.md
+2026-12-26 15:36:54,756 [INFO] 발행 성공: 동작구 맞벌이 부부라면 꼭 챙겨야 할 ‘백일 축하용품 대여’ 신청 지원받 | insurance | gemini-3.1-flash-lite
+2026-12-26 15:36:54,761 [INFO] 처리 중: [주택담보대출] 제주은행 - 제주홈대출
+2026-12-26 15:36:56,435 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 15:37:05,103 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 15:37:05,107 [INFO] 제목 추출: 신혼부부 내 집 마련, 제주은행 주택담보대출 조건과 비용 완벽 정리
+2026-12-26 15:37:05,107 [INFO] refinish_title 적용: 신혼부부 내 집 마련, 제주은행 주택담보대출 조건과 비용 완벽 정리 놓친 적 있으신가요?
+2026-12-26 15:37:05,470 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-26 15:37:05,470 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-26 15:37:06,388 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/신혼부부-내-집-마련-제주은행-주택담보대출-조건과-비용-완벽-정리-놓친-적-있으신가요-107084.md
+2026-12-26 15:37:06,389 [INFO] 발행 성공: 신혼부부 내 집 마련, 제주은행 주택담보대출 조건과 비용 완벽 정리 놓친 | loan | gemini-3.1-flash-lite
+2026-12-26 15:37:06,395 [INFO] 처리 중: 동작구 출산축하용품 구입비 지원
+2026-12-26 15:37:07,690 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 15:37:15,201 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 15:37:15,206 [INFO] 제목 추출: 동작구 신혼부부라면 꼭 챙겨야 할 출산축하용품 구입비 지원 총정리
+2026-12-26 15:37:15,206 [INFO] refinish_title 적용: 동작구 신혼부부라면 꼭 챙겨야 할 출산축하용품 구입비 지원 미리 챙기는 법
+2026-12-26 15:37:15,566 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-26 15:37:15,566 [INFO] [validator] 수정됨: ['YEAR_REPLACED:2023,2024']
+2026-12-26 15:37:16,870 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/동작구-신혼부부라면-꼭-챙겨야-할-출산축하용품-구입비-지원-미리-챙기는-법-000164.md
+2026-12-26 15:37:16,872 [INFO] 발행 성공: 동작구 신혼부부라면 꼭 챙겨야 할 출산축하용품 구입비 지원 미리 챙기는  | insurance | gemini-3.1-flash-lite
+2026-12-26 15:37:16,877 [INFO] 처리 중: [주택담보대출] 제주은행 - 제주장기모기지론
+2026-12-26 15:37:18,401 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 15:37:28,483 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 15:37:28,486 [INFO] 제목 추출: 생애 최초 내 집 마련, 제주은행 장기모기지론으로 시작하는 법
+2026-12-26 15:37:28,486 [INFO] refinish_title 적용: 생애 최초 내 집 마련, 제주은행 장기모기지론으로 시작하는 법 5분 만에 정리
+2026-12-26 15:37:28,859 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-26 15:37:28,859 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-26 15:37:29,680 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/생애-최초-내-집-마련-제주은행-장기모기지론으로-시작하는-법-5분-만에-정리-109121.md
+2026-12-26 15:37:29,682 [INFO] 발행 성공: 생애 최초 내 집 마련, 제주은행 장기모기지론으로 시작하는 법 5분 만에 | loan | gemini-3.1-flash-lite
+2026-12-26 15:37:29,687 [INFO] 처리 중: 영세관광사업자 금융지원 협약보증
+2026-12-26 15:39:01,510 [INFO] Retrying request in 0.377615 seconds (retry 1 of 2)
+2026-12-26 15:39:02,386 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 15:39:09,876 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-26 15:39:09,879 [INFO] 제목 추출: 30대 직장인, 사이드 프로젝트로 관광업 시작했다면? ‘영세관광사업자 금
+2026-12-26 15:39:09,879 [INFO] refinish_title 적용: 30대 직장인, 사이드 프로젝트로 관광업 시작했다면? ‘영세관광사업자 금융지원’ 체크리스트
+2026-12-26 15:39:11,058 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-26 15:39:11,059 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-26 15:39:12,030 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인-사이드-프로젝트로-관광업-시작했다면-영세관광사업자-금융지원-체크리스트-총정리-000066.md
+2026-12-26 15:39:12,031 [INFO] 발행 성공: 30대 직장인, 사이드 프로젝트로 관광업 시작했다면? ‘영세관광사업자 금 | general | gemini-3.1-flash-lite
+2026-12-26 15:39:12,031 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-26 15:39:12,031 [INFO] 파이프라인 종료 2026-12-26 15:39:12

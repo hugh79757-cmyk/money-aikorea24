@@ -5936,3 +5936,56 @@ Big적금
 2026-12-27 15:59:51,132 [INFO] 발행 성공: 사업자라면 주목, 은행 방문 없이 3천만 원 지원받는 온[溫, ON]택트 | general | gemini-3.1-flash-lite
 2026-12-27 15:59:51,132 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-27 15:59:51,132 [INFO] 파이프라인 종료 2026-12-27 15:59:51
+2026-12-28 19:55:08,062 [INFO] 파이프라인 시작 2026-12-28 19:55:08
+2026-12-28 19:55:08,067 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-28 19:55:08,074 [INFO] 처리 중: 동작구 여성 HPV 검사비 청구
+2026-12-28 19:55:09,472 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 19:55:26,336 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 19:55:26,343 [INFO] 제목 추출: 동작구 맞벌이 부부라면 꼭 챙길 HPV 검사비 지원 3만원 활용법
+2026-12-28 19:55:26,343 [INFO] refinish_title 적용: 동작구 맞벌이 부부라면 꼭 챙길 HPV 검사비 지원 3만원 활용법 놓치면 아까운
+2026-12-28 19:55:26,722 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-28 19:55:26,723 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-28 19:55:27,746 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/동작구-맞벌이-부부라면-꼭-챙길-HPV-검사비-지원-3만원-활용법-놓치면-아까운-000191.md
+2026-12-28 19:55:27,748 [INFO] 발행 성공: 동작구 맞벌이 부부라면 꼭 챙길 HPV 검사비 지원 3만원 활용법 놓치면 | insurance | gemini-3.1-flash-lite
+2026-12-28 19:55:27,752 [INFO] 처리 중: [주택담보대출] 전북은행 - JB우리집대출
+2026-12-28 19:55:29,379 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 19:55:36,422 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 19:55:36,427 [INFO] 제목 추출: 신혼부부 생애 첫 내 집 마련, 전북은행 주택담보대출 조건과 비용 총정리
+2026-12-28 19:55:36,427 [INFO] refinish_title 적용: 신혼부부 생애 첫 내 집 마련, 전북은행 주택담보대출 조건과 비용 미리 챙기는 법
+2026-12-28 19:55:36,803 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-28 19:55:36,803 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-28 19:55:38,219 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/신혼부부-생애-첫-내-집-마련-전북은행-주택담보대출-조건과-비용-미리-챙기는-법-R0001C.md
+2026-12-28 19:55:38,221 [INFO] 발행 성공: 신혼부부 생애 첫 내 집 마련, 전북은행 주택담보대출 조건과 비용 미리  | loan | gemini-3.1-flash-lite
+2026-12-28 19:55:38,225 [INFO] 처리 중: 예방접종 지원
+2026-12-28 19:56:37,275 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-12-28 19:56:37,275 [INFO] Retrying request in 0.375272 seconds (retry 1 of 2)
+2026-12-28 19:56:38,173 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 19:56:59,670 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-12-28 19:56:59,671 [INFO] Retrying request in 0.395270 seconds (retry 1 of 2)
+2026-12-28 19:57:02,519 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 19:57:02,524 [INFO] 제목 추출: 맞벌이 신혼부부, 우리 가족 건강 챙기는 예방접종 지원 사업 총정리
+2026-12-28 19:57:02,525 [INFO] refinish_title 적용: 맞벌이 신혼부부, 우리 가족 건강 챙기는 예방접종 지원 사업 3단계로 끝내기
+2026-12-28 19:57:02,894 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-28 19:57:02,895 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:조건']
+2026-12-28 19:57:03,780 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-신혼부부-우리-가족-건강-챙기는-예방접종-지원-사업-3단계로-끝내기-000101.md
+2026-12-28 19:57:03,782 [INFO] 발행 성공: 맞벌이 신혼부부, 우리 가족 건강 챙기는 예방접종 지원 사업 3단계로 끝 | insurance | gemini-3.1-flash-lite
+2026-12-28 19:57:03,785 [INFO] 처리 중: [주택담보대출] 경남은행 - 집집마다 도움대출II
+2026-12-28 19:57:05,146 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 19:57:12,460 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 19:57:12,465 [INFO] 제목 추출: 경남 지역 신혼부부, 내 집 마련 주택담보대출 전략과 경남은행 상품 분석
+2026-12-28 19:57:12,465 [INFO] refinish_title 적용: 경남 지역 신혼부부, 내 집 마련 주택담보대출 전략과 경남은행 상품 분석 비교해 봤습니다
+2026-12-28 19:57:12,836 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-28 19:57:12,836 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-28 19:57:14,498 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/경남-지역-신혼부부-내-집-마련-주택담보대출-전략과-경남은행-상품-분석-비교해-봤습니다-002130.md
+2026-12-28 19:57:14,500 [INFO] 발행 성공: 경남 지역 신혼부부, 내 집 마련 주택담보대출 전략과 경남은행 상품 분석 | loan | gemini-3.1-flash-lite
+2026-12-28 19:57:14,504 [INFO] 처리 중: 기업가형 소상공인 지원 협약보증
+2026-12-28 19:57:15,743 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 19:57:36,094 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-28 19:57:36,099 [INFO] 제목 추출: 30대 직장인, 퇴사 후 '로컬 브랜드' 창업 꿈꾼다면? 기업가형 소상공
+2026-12-28 19:57:36,099 [INFO] refinish_title 적용: 30대 직장인, 퇴사 후 '로컬 브랜드' 창업 꿈꾼다면? 기업가형 소상공인 보증 활용법 지
+2026-12-28 19:57:36,481 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-28 19:57:36,481 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-28 19:57:38,517 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인-퇴사-후-로컬-브랜드-창업-꿈꾼다면-기업가형-소상공인-보증-활용법-지원받는-방법-000070.md
+2026-12-28 19:57:38,519 [INFO] 발행 성공: 30대 직장인, 퇴사 후 '로컬 브랜드' 창업 꿈꾼다면? 기업가형 소상공 | general | gemini-3.1-flash-lite
+2026-12-28 19:57:38,519 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-28 19:57:38,519 [INFO] 파이프라인 종료 2026-12-28 19:57:38

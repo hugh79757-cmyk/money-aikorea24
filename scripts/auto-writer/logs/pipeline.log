@@ -6035,3 +6035,43 @@ Big적금
 2026-12-29 17:04:55,911 [INFO] 발행 성공: 30대 직장인, 사이드 프로젝트로 창업 고민한다면? 녹색기업지원 특례보증 | general | gemini-3.1-flash-lite
 2026-12-29 17:04:55,912 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-29 17:04:55,912 [INFO] 파이프라인 종료 2026-12-29 17:04:55
+2026-12-30 16:54:11,248 [INFO] 파이프라인 시작 2026-12-30 16:54:11
+2026-12-30 16:54:11,251 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-30 16:54:11,260 [INFO] 처리 중: 장애인 활동지원(구비추가)
+2026-12-30 16:54:11,260 [INFO] [SKIP] 부적합 키워드: 장애인 활동지원(구비추가)
+2026-12-30 16:54:11,304 [INFO] 처리 중: 저소득 재가 장애인 밑반찬 지원
+2026-12-30 16:54:18,302 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-12-30 16:54:18,302 [INFO] Retrying request in 0.384639 seconds (retry 1 of 2)
+2026-12-30 16:54:19,762 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-30 16:54:34,708 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-30 16:54:34,713 [INFO] 제목 추출: 맞벌이 신혼부부라면 꼭 알아야 할 관악구 저소득 재가 장애인 밑반찬 지원
+2026-12-30 16:54:34,713 [INFO] refinish_title 적용: 맞벌이 신혼부부라면 꼭 알아야 할 관악구 저소득 재가 장애인 밑반찬 지원 제도 꼭 알아두세
+2026-12-30 16:54:35,005 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-30 16:54:36,106 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-신혼부부라면-꼭-알아야-할-관악구-저소득-재가-장애인-밑반찬-지원-제도-꼭-알아두세요-000107.md
+2026-12-30 16:54:36,200 [INFO] 발행 성공: 맞벌이 신혼부부라면 꼭 알아야 할 관악구 저소득 재가 장애인 밑반찬 지원 | insurance | gemini-3.1-flash-lite
+2026-12-30 16:54:36,205 [INFO] 처리 중: [주택담보대출] 한국산업은행 - 산은 주택대출
+(생활자금)
+2026-12-30 16:54:40,337 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-30 16:54:51,309 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-30 16:54:51,314 [INFO] 제목 추출: 신혼부부 내 집 마련, 한국산업은행 주택담보대출 활용 가능할까?
+2026-12-30 16:54:51,314 [INFO] refinish_title 적용: 신혼부부 내 집 마련, 한국산업은행 주택담보대출 활용 가능할까? 100% 활용법
+2026-12-30 16:54:51,334 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-30 16:54:51,334 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법']
+2026-12-30 16:54:52,265 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/신혼부부-내-집-마련-한국산업은행-주택담보대출-활용-가능할까-100-활용법-0030_1.md
+2026-12-30 16:54:52,267 [INFO] 발행 성공: 신혼부부 내 집 마련, 한국산업은행 주택담보대출 활용 가능할까? 100% | loan | gemini-3.1-flash-lite
+2026-12-30 16:54:52,272 [INFO] 처리 중: [주택담보대출] 국민은행 - KB주택담보대출변동
+(일반자금)
+2026-12-30 16:54:53,962 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-12-30 16:54:53,963 [INFO] Retrying request in 0.436645 seconds (retry 1 of 2)
+2026-12-30 16:54:55,096 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-30 16:55:05,859 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-30 16:55:05,866 [INFO] 제목 추출: 생애 최초 내 집 마련, KB국민은행 주택담보대출 금리와 비용 완벽 분석
+2026-12-30 16:55:05,866 [INFO] refinish_title 적용: 생애 최초 내 집 마련, KB국민은행 주택담보대출 금리와 비용 완벽 분석 돌려받는 법
+2026-12-30 16:55:06,242 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-30 16:55:06,243 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-30 16:55:07,206 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/생애-최초-내-집-마련-KB국민은행-주택담보대출-금리와-비용-완벽-분석-돌려받는-법-000002.md
+2026-12-30 16:55:07,207 [INFO] 발행 성공: 생애 최초 내 집 마련, KB국민은행 주택담보대출 금리와 비용 완벽 분석 | loan | gemini-3.1-flash-lite
+2026-12-30 16:55:07,212 [INFO] 처리 중: 취약계층 인플루엔자 백신 및 접종 지원
+2026-12-30 16:55:07,212 [INFO] [SKIP] 부적합 키워드: 취약계층 인플루엔자 백신 및 접종 지원
+2026-12-30 16:55:07,213 [INFO] 3건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-30 16:55:07,214 [INFO] 파이프라인 종료 2026-12-30 16:55:07

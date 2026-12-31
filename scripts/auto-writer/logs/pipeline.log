@@ -6075,3 +6075,45 @@ Big적금
 2026-12-30 16:55:07,212 [INFO] [SKIP] 부적합 키워드: 취약계층 인플루엔자 백신 및 접종 지원
 2026-12-30 16:55:07,213 [INFO] 3건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-30 16:55:07,214 [INFO] 파이프라인 종료 2026-12-30 16:55:07
+2026-12-31 17:03:33,326 [INFO] 파이프라인 시작 2026-12-31 17:03:33
+2026-12-31 17:03:33,330 [INFO] 오늘 0건 발행됨, 5건 남음
+2026-12-31 17:03:33,337 [INFO] 처리 중: 저소득주민 국민건강보험료 및 노인장기요양보험료 지원
+2026-12-31 17:03:33,337 [INFO] [SKIP] 부적합 키워드: 저소득주민 국민건강보험료 및 노인장기요양보험료 지원
+2026-12-31 17:03:33,350 [INFO] 처리 중: 장애인가정 양육지원금 지급
+2026-12-31 17:03:35,967 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-31 17:04:19,728 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-31 17:04:19,737 [INFO] 제목 추출: 관악구 거주 장애인 가정이라면 매월 10만 원, 양육지원금 신청하세요
+2026-12-31 17:04:19,738 [INFO] refinish_title 적용: 관악구 거주 장애인 가정이라면 매월 10만 원, 양육지원금 신청하세요 완벽 가이드
+2026-12-31 17:04:20,141 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-31 17:04:20,142 [INFO] [validator] 수정됨: ['YEAR_REPLACED:2022']
+2026-12-31 17:04:21,066 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/관악구-거주-장애인-가정이라면-매월-10만-원-양육지원금-신청하세요-완벽-가이드-000116.md
+2026-12-31 17:04:21,069 [INFO] 발행 성공: 관악구 거주 장애인 가정이라면 매월 10만 원, 양육지원금 신청하세요 완 | insurance | gemini-3.1-flash-lite
+2026-12-31 17:04:21,074 [INFO] 처리 중: 수출유망 중소기업 지원 특례보증
+2026-12-31 17:04:26,346 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-31 17:04:36,633 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-31 17:04:36,636 [INFO] 제목 추출: 30대 직장인, 내 사업 준비한다면? 수출유망 중소기업 특례보증 활용법
+2026-12-31 17:04:36,636 [INFO] refinish_title 적용: 30대 직장인, 내 사업 준비한다면? 수출유망 중소기업 특례보증 활용법 덜어주는 법
+2026-12-31 17:04:37,064 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-31 17:04:37,065 [INFO] [validator] 수정됨: ['HEADING_MISSING:방법']
+2026-12-31 17:04:37,955 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인-내-사업-준비한다면-수출유망-중소기업-특례보증-활용법-덜어주는-법-000072.md
+2026-12-31 17:04:37,957 [INFO] 발행 성공: 30대 직장인, 내 사업 준비한다면? 수출유망 중소기업 특례보증 활용법  | general | gemini-3.1-flash-lite
+2026-12-31 17:04:37,962 [INFO] 처리 중: [주택담보대출] 국민은행 - KB스타 아파트담보대출 혼합금리(주택자금)
+2026-12-31 17:04:39,841 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-31 17:04:50,608 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-31 17:04:50,612 [INFO] 제목 추출: 35세 신혼부부, 국민은행 주택담보대출 실행 전 반드시 확인해야 할 3가
+2026-12-31 17:04:50,612 [INFO] refinish_title 적용: 35세 신혼부부, 국민은행 주택담보대출 실행 전 반드시 확인해야 할 3가지 받는 법
+2026-12-31 17:04:51,015 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-31 17:04:51,015 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법']
+2026-12-31 17:04:51,975 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/35세-신혼부부-국민은행-주택담보대출-실행-전-반드시-확인해야-할-3가지-받는-법-100045.md
+2026-12-31 17:04:51,977 [INFO] 발행 성공: 35세 신혼부부, 국민은행 주택담보대출 실행 전 반드시 확인해야 할 3가 | loan | gemini-3.1-flash-lite
+2026-12-31 17:04:51,983 [INFO] 처리 중: 관악 청년 1인 가구 무료 건강검진
+2026-12-31 17:04:53,909 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-31 17:05:07,023 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-31 17:05:07,028 [INFO] 제목 추출: 관악구 거주 1인 가구 청년이라면, 47종 무료 건강검진 놓치지 마세요
+2026-12-31 17:05:07,028 [INFO] refinish_title 적용: 관악구 거주 1인 가구 청년이라면, 47종 무료 건강검진 100% 활용법
+2026-12-31 17:05:07,434 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2026-12-31 17:05:07,434 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2026-12-31 17:05:08,216 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/관악구-거주-1인-가구-청년이라면-47종-무료-건강검진-100-활용법-000124.md
+2026-12-31 17:05:08,218 [INFO] 발행 성공: 관악구 거주 1인 가구 청년이라면, 47종 무료 건강검진 100% 활용법 | insurance | gemini-3.1-flash-lite
+2026-12-31 17:05:08,218 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
+2026-12-31 17:05:08,218 [INFO] 파이프라인 종료 2026-12-31 17:05:08

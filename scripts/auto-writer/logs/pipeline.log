@@ -6117,3 +6117,51 @@ Big적금
 2026-12-31 17:05:08,218 [INFO] 발행 성공: 관악구 거주 1인 가구 청년이라면, 47종 무료 건강검진 100% 활용법 | insurance | gemini-3.1-flash-lite
 2026-12-31 17:05:08,218 [INFO] 4건 발행 완료 (배포 스킵 — CI 모드)
 2026-12-31 17:05:08,218 [INFO] 파이프라인 종료 2026-12-31 17:05:08
+2027-01-01 17:14:10,840 [INFO] 파이프라인 시작 2027-01-01 17:14:10
+2027-01-01 17:14:10,844 [INFO] 오늘 0건 발행됨, 5건 남음
+2027-01-01 17:14:10,852 [INFO] 처리 중: [주택담보대출] 신한은행 - 신한주택대출(아파트)
+2027-01-01 17:14:12,661 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 17:14:19,667 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 17:14:19,674 [INFO] 제목 추출: 서울 신혼부부 내 집 마련, 신한은행 주택담보대출 조건과 비용 완벽 정리
+2027-01-01 17:14:19,674 [INFO] refinish_title 적용: 서울 신혼부부 내 집 마련, 신한은행 주택담보대출 조건과 비용 완벽 정리 제대로 챙기려면?
+2027-01-01 17:14:20,024 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2027-01-01 17:14:20,025 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법']
+2027-01-01 17:14:20,951 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/서울-신혼부부-내-집-마련-신한은행-주택담보대출-조건과-비용-완벽-정리-제대로-챙기려면-R0001B.md
+2027-01-01 17:14:20,958 [INFO] 발행 성공: 서울 신혼부부 내 집 마련, 신한은행 주택담보대출 조건과 비용 완벽 정리 | loan | gemini-3.1-flash-lite
+2027-01-01 17:14:20,963 [INFO] 처리 중: 소기업·소상공인 전환보증
+2027-01-01 17:14:22,204 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 17:14:28,317 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 17:14:28,320 [INFO] 제목 추출: 소기업·소상공인 전환보증, 경영 안정과 만기 상환 부담 줄이는 법
+2027-01-01 17:14:28,320 [INFO] refinish_title 적용: 소기업·소상공인 전환보증, 경영 안정과 만기 상환 부담 줄이는 법 아낄 수 있는 법
+2027-01-01 17:14:29,297 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2027-01-01 17:14:29,297 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'YEAR_REPLACED:2024']
+2027-01-01 17:14:30,206 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/소기업소상공인-전환보증-경영-안정과-만기-상환-부담-줄이는-법-아낄-수-있는-법-000073.md
+2027-01-01 17:14:30,208 [INFO] 발행 성공: 소기업·소상공인 전환보증, 경영 안정과 만기 상환 부담 줄이는 법 아낄  | general | gemini-3.1-flash-lite
+2027-01-01 17:14:30,213 [INFO] 처리 중: [주택담보대출] 신한은행 - 신한주택대출
+2027-01-01 17:14:31,379 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 17:14:38,474 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 17:14:38,476 [INFO] 제목 추출: 서울 신혼부부 내 집 마련, 신한은행 주택담보대출 조건과 비용 완벽 분석
+2027-01-01 17:14:38,476 [INFO] refinish_title 적용: 서울 신혼부부 내 집 마련, 신한은행 주택담보대출 조건과 비용 완벽 분석 실제 사례
+2027-01-01 17:14:38,811 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2027-01-01 17:14:38,811 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2027-01-01 17:14:40,002 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/서울-신혼부부-내-집-마련-신한은행-주택담보대출-조건과-비용-완벽-분석-실제-사례-R0001C.md
+2027-01-01 17:14:40,004 [INFO] 발행 성공: 서울 신혼부부 내 집 마련, 신한은행 주택담보대출 조건과 비용 완벽 분석 | loan | gemini-3.1-flash-lite
+2027-01-01 17:14:40,009 [INFO] 처리 중: (관악구) 난임부부시술 약제비 지원 (시술 후 원외 약제비 신청)
+2027-01-01 17:14:41,294 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 17:14:48,296 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 17:14:48,302 [INFO] 제목 추출: 관악구 거주 신혼부부라면 꼭 챙길 난임 시술 약제비 지원 혜택
+2027-01-01 17:14:48,302 [INFO] refinish_title 적용: 관악구 거주 신혼부부라면 꼭 챙길 난임 시술 약제비 지원 혜택 클리어하게 정리
+2027-01-01 17:14:48,633 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2027-01-01 17:14:49,440 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/관악구-거주-신혼부부라면-꼭-챙길-난임-시술-약제비-지원-혜택-클리어하게-정리-000295.md
+2027-01-01 17:14:49,442 [INFO] 발행 성공: 관악구 거주 신혼부부라면 꼭 챙길 난임 시술 약제비 지원 혜택 클리어하게 | insurance | gemini-3.1-flash-lite
+2027-01-01 17:14:49,447 [INFO] 처리 중: [주택담보대출] 농협은행주식회사 - NH주택담보대출
+2027-01-01 17:14:50,774 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 17:14:57,463 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-01 17:14:57,466 [INFO] 제목 추출: 서울 신혼부부 내 집 마련, 농협 NH주택담보대출 조건과 비용 총정리
+2027-01-01 17:14:57,466 [INFO] refinish_title 적용: 서울 신혼부부 내 집 마련, 농협 NH주택담보대출 조건과 비용 꼭 챙기세요
+2027-01-01 17:14:57,814 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2027-01-01 17:14:57,814 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?', 'HEADING_MISSING:방법']
+2027-01-01 17:14:58,605 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/서울-신혼부부-내-집-마련-농협-NH주택담보대출-조건과-비용-꼭-챙기세요-780001.md
+2027-01-01 17:14:58,607 [INFO] 발행 성공: 서울 신혼부부 내 집 마련, 농협 NH주택담보대출 조건과 비용 꼭 챙기세 | loan | gemini-3.1-flash-lite
+2027-01-01 17:14:58,607 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
+2027-01-01 17:14:58,607 [INFO] 파이프라인 종료 2027-01-01 17:14:58

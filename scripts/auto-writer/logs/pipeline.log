@@ -6165,3 +6165,51 @@ Big적금
 2027-01-01 17:14:58,607 [INFO] 발행 성공: 서울 신혼부부 내 집 마련, 농협 NH주택담보대출 조건과 비용 꼭 챙기세 | loan | gemini-3.1-flash-lite
 2027-01-01 17:14:58,607 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
 2027-01-01 17:14:58,607 [INFO] 파이프라인 종료 2027-01-01 17:14:58
+2027-01-02 16:04:33,210 [INFO] 파이프라인 시작 2027-01-02 16:04:33
+2027-01-02 16:04:33,215 [INFO] 오늘 0건 발행됨, 5건 남음
+2027-01-02 16:04:33,223 [INFO] 처리 중: 관악구 깡충깡충 성장양육지원금
+2027-01-02 16:04:37,370 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-02 16:04:47,187 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-02 16:04:47,194 [INFO] 제목 추출: 맞벌이 신혼부부, 관악구에서 2~4세 자녀 키운다면 90만 원 챙기세요
+2027-01-02 16:04:47,194 [INFO] refinish_title 적용: 맞벌이 신혼부부, 관악구에서 2~4세 자녀 키운다면 90만 원 챙기세요 이번 달 바뀐 점
+2027-01-02 16:04:47,576 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2027-01-02 16:04:47,577 [INFO] [validator] 수정됨: ['HEADING_MISSING:방법']
+2027-01-02 16:04:48,901 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/맞벌이-신혼부부-관악구에서-24세-자녀-키운다면-90만-원-챙기세요-이번-달-바뀐-점-000299.md
+2027-01-02 16:04:48,911 [INFO] 발행 성공: 맞벌이 신혼부부, 관악구에서 2~4세 자녀 키운다면 90만 원 챙기세요  | insurance | gemini-3.1-flash-lite
+2027-01-02 16:04:48,916 [INFO] 처리 중: [주택담보대출] 농협은행주식회사 - 채움고정금리모기지론
+2027-01-02 16:04:50,908 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-02 16:05:12,898 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-02 16:05:12,900 [INFO] 제목 추출: 서울 신혼부부 내 집 마련, 농협 채움고정금리모기지론 선택 전 확인사항
+2027-01-02 16:05:12,900 [INFO] refinish_title 적용: 서울 신혼부부 내 집 마련, 농협 채움고정금리모기지론 선택 전 확인사항 100% 활용법
+2027-01-02 16:05:13,409 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2027-01-02 16:05:13,409 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2027-01-02 16:05:14,548 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/서울-신혼부부-내-집-마련-농협-채움고정금리모기지론-선택-전-확인사항-100-활용법-370003.md
+2027-01-02 16:05:14,550 [INFO] 발행 성공: 서울 신혼부부 내 집 마련, 농협 채움고정금리모기지론 선택 전 확인사항  | loan | gemini-3.1-flash-lite
+2027-01-02 16:05:14,555 [INFO] 처리 중: 첫걸음기업 금융지원 협약보증
+2027-01-02 16:05:16,370 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-02 16:05:32,189 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-02 16:05:32,191 [INFO] 제목 추출: 30대 직장인, 퇴사 후 창업 고민이라면? '첫걸음기업 금융지원' 보증 
+2027-01-02 16:05:32,191 [INFO] refinish_title 적용: 30대 직장인, 퇴사 후 창업 고민이라면? '첫걸음기업 금융지원' 보증 한도 확인하기 정리
+2027-01-02 16:05:32,562 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2027-01-02 16:05:33,510 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-직장인-퇴사-후-창업-고민이라면-첫걸음기업-금융지원-보증-한도-확인하기-정리해-드립니다-000074.md
+2027-01-02 16:05:33,513 [INFO] 발행 성공: 30대 직장인, 퇴사 후 창업 고민이라면? '첫걸음기업 금융지원' 보증  | general | gemini-3.1-flash-lite
+2027-01-02 16:05:33,518 [INFO] 처리 중: [주택담보대출] 주식회사 하나은행 - 하나원큐아파트론2
+2027-01-02 16:05:58,929 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-02 16:06:12,382 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-02 16:06:12,386 [INFO] 제목 추출: 30대 신혼부부, 내 집 마련을 위한 하나은행 아파트론2 금리 및 비용 
+2027-01-02 16:06:12,386 [INFO] refinish_title 적용: 30대 신혼부부, 내 집 마련을 위한 하나은행 아파트론2 금리 및 비용 덜어주는 법
+2027-01-02 16:06:12,674 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2027-01-02 16:06:12,674 [INFO] [validator] 수정됨: ['HEADING_MISSING:이란?']
+2027-01-02 16:06:13,445 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/30대-신혼부부-내-집-마련을-위한-하나은행-아파트론2-금리-및-비용-덜어주는-법-0386-1.md
+2027-01-02 16:06:13,448 [INFO] 발행 성공: 30대 신혼부부, 내 집 마련을 위한 하나은행 아파트론2 금리 및 비용  | loan | gemini-3.1-flash-lite
+2027-01-02 16:06:13,453 [INFO] 처리 중: 관악구 출생축하용품 지원
+2027-01-02 16:06:15,475 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-02 16:06:21,233 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2027-01-02 16:06:21,238 [INFO] 제목 추출: 관악구 맞벌이 부부라면 꼭 챙겨야 할 출생축하용품 지원 혜택
+2027-01-02 16:06:21,238 [INFO] refinish_title 적용: 관악구 맞벌이 부부라면 꼭 챙겨야 할 출생축하용품 지원 혜택 핵심 요약
+2027-01-02 16:06:21,247 [INFO] [reviewer] ['Mimo 검수 실패: HTTPSConnectionPool(host=\'api.mimo.kr\', port=443): Max retries exceeded with url: /v2_5/complete (Caused by NameResolutionError("HTTPSConnection(host=\'api.mimo.kr\', port=443): Failed to resolve \'api.mimo.kr\' ([Errno -2] Name or service not known)"))']
+2027-01-02 16:06:21,248 [INFO] [validator] 수정됨: ['YEAR_REPLACED:2024']
+2027-01-02 16:06:22,120 [INFO] 저장: /home/runner/work/money-aikorea24/money-aikorea24/src/content/blog/관악구-맞벌이-부부라면-꼭-챙겨야-할-출생축하용품-지원-혜택-핵심-요약-000302.md
+2027-01-02 16:06:22,122 [INFO] 발행 성공: 관악구 맞벌이 부부라면 꼭 챙겨야 할 출생축하용품 지원 혜택 핵심 요약 | insurance | gemini-3.1-flash-lite
+2027-01-02 16:06:22,122 [INFO] 5건 발행 완료 (배포 스킵 — CI 모드)
+2027-01-02 16:06:22,122 [INFO] 파이프라인 종료 2027-01-02 16:06:22
